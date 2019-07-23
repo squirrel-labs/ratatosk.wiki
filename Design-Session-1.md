@@ -28,7 +28,7 @@ Beginn: 16:00 Uhr
 
 ### Top 1: *Aktuellen Stand und Aufgaben klären*
 - Elias: klärt die aktuellen Fortschritte des Projekts:
-  - Elias: Zeigt aktuelle [Entwürfe](/TrueDoctor/DiscoBot/wiki/Grafikdesign#entw%C3%BCrfe)
+  - Elias: Zeigt aktuelle [Entwürfe](/TrueDoctor/ratatosk/wiki/Grafikdesign#entw%C3%BCrfe)
   - Elias: Momentane Aufgabe für Design ist einen Charakter*in vollständig zu Entwerfen
 - Alle: Idden und Vorschläge für Level und Charakterdesign:
   - Partikeleffekte im Level
