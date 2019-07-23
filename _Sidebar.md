@@ -1,19 +1,19 @@
 ## Navigationsleiste
 
-> ### **[Main Page :octocat:](/TrueDoctor/DiscoBot/wiki/Home)**
+> ### **[Main Page :octocat:](/TrueDoctor/ratatosk/wiki/Home)**
 > **Brainstorming**: \
->       [Sessions Liste :page_with_curl:](/TrueDoctor/DiscoBot/wiki/Home#user-content-brainstorming-sessions) \
->       [Letzte Session :arrow_backward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-6) \
->       [Nächste Session :arrow_forward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-7) \
->       [Last Design-Session :point_left:](/TrueDoctor/DiscoBot/wiki/Design-Session-2) \
->       [Next Design-Session :point_right:](/TrueDoctor/DiscoBot/wiki/Design-Session-3) \
+>       [Sessions Liste :page_with_curl:](/TrueDoctor/ratatosk/wiki/Home#user-content-brainstorming-sessions) \
+>       [Letzte Session :arrow_backward:](/TrueDoctor/ratatosk/wiki/Brainstorming-6) \
+>       [Nächste Session :arrow_forward:](/TrueDoctor/ratatosk/wiki/Brainstorming-7) \
+>       [Last Design-Session :point_left:](/TrueDoctor/ratatosk/wiki/Design-Session-2) \
+>       [Next Design-Session :point_right:](/TrueDoctor/ratatosk/wiki/Design-Session-3) \
 >       [Namensänderung :pencil2:](/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) \
 > **Design**: \
->       [Sound :headphones:](/TrueDoctor/DiscoBot/wiki/Sounddesign) \
->       [Grafikdesign :person_fencing:](/TrueDoctor/DiscoBot/wiki/Grafikdesign) \
->       [Animationen :film_strip:](/TrueDoctor/DiscoBot/wiki/Animationen) \
+>       [Sound :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign) \
+>       [Grafikdesign :person_fencing:](/TrueDoctor/ratatosk/wiki/Grafikdesign) \
+>       [Animationen :film_strip:](/TrueDoctor/ratatosk/wiki/Animationen) \
 > **Programmierung**: \
->       [Gamelogik :gear:](/TrueDoctor/DiscoBot/wiki/Gamelogik) \
->       [Frontend :space_invader:](/TrueDoctor/DiscoBot/wiki/Frontend) \
->       [Backend :file_cabinet:](/TrueDoctor/DiscoBot/wiki/Backend)
+>       [Gamelogik :gear:](/TrueDoctor/ratatosk/wiki/Gamelogik) \
+>       [Frontend :space_invader:](/TrueDoctor/ratatosk/wiki/Frontend) \
+>       [Backend :file_cabinet:](/TrueDoctor/ratatosk/wiki/Backend)
  
