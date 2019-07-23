@@ -35,10 +35,10 @@ Protokoll: [Jan](https://github.com/natrixaeria), [Niklas](https://github.com/ko
 - Moritz: Noch nie Nidhogg gespielt
 - [Dennis](https://github.com/TrueDoctor): Stellt Nidhogg vor
 - Projekt Teilt sich
-    - [Gamedesign](https://github.com/TrueDoctor/DiscoBot/wiki/Gamedesign)
-    - [Grafikdesign](https://github.com/TrueDoctor/DiscoBot/wiki/Grafikdesign)
-    - [Musik- + Sounddesign](https://github.com/TrueDoctor/DiscoBot/wiki/Sounddesign)
-    - [Leveldesign](https://github.com/TrueDoctor/DiscoBot/wiki/Leveldesign)
+    - [Gamedesign](https://github.com/TrueDoctor/ratatosk/wiki/Gamedesign)
+    - [Grafikdesign](https://github.com/TrueDoctor/ratatosk/wiki/Grafikdesign)
+    - [Musik- + Sounddesign](https://github.com/TrueDoctor/ratatosk/wiki/Sounddesign)
+    - [Leveldesign](https://github.com/TrueDoctor/ratatosk/wiki/Leveldesign)
 - [Dennis](https://github.com/TrueDoctor): Programmierung: Teilt sich in
     - Frontend in [WASM](https://webassembly.org/)
     - Server
