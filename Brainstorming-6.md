@@ -55,10 +55,10 @@ Begin: 17:42
 
 ### Top 3: *Über Logos diskutieren*
 - Anna: stellt ihre Logos vor => Eichhörnchenlogos, weil süß
-  - [Erstes Logo](/TrueDoctor/DiscoBot/animation/webhogg/animation/Logos/ratatosk1.png): Gute Symmetrie
-  - [Zweites Logo](/TrueDoctor/DiscoBot/animation/webhogg/animation/Logos/ratatosk2.png): Eher beliebt; Eichhörnchenschatten sieht gut aus
-  - [Drittes Logo](/TrueDoctor/DiscoBot/animation/webhogg/animation/Logos/ratatosk3.png): Sieht aus wie ein Killereichhörnchen
-  - [Viertes Logo](/TrueDoctor/DiscoBot/animation/webhogg/animation/Logos/ratatosk4.png): gemischte Meinungen über halb gepixelt, halb scharf; dennoch gutes Konzept
-  - [Fünftes Logo](/TrueDoctor/DiscoBot/animation/webhogg/animation/Logos/ratatosk5.png): Ohren sehen wie Füße aus
+  - [Erstes Logo](/TrueDoctor/ratatosk/blob/animation/animation/Logos/ratatosk1.png): Gute Symmetrie
+  - [Zweites Logo](/TrueDoctor/ratatosk/blob/animation/animation/Logos/ratatosk2.png): Eher beliebt; Eichhörnchenschatten sieht gut aus
+  - [Drittes Logo](/TrueDoctor/ratatosk/blob/animation/animation/Logos/ratatosk3.png): Sieht aus wie ein Killereichhörnchen
+  - [Viertes Logo](/TrueDoctor/ratatosk/blob/animation/animation/Logos/ratatosk4.png): gemischte Meinungen über halb gepixelt, halb scharf; dennoch gutes Konzept
+  - [Fünftes Logo](/TrueDoctor/ratatosk/blob/animation/animation/Logos/ratatosk5.png): Ohren sehen wie Füße aus
 
 Ende: 19:04
