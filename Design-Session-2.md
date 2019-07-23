@@ -27,21 +27,21 @@ Beginn 16:12
 - Elias: stellt Entwürfe vor
   - Problem: Mangel an Identität
 - **Meinungsrunde:**
-  - Elias: für einfarbige (schlichtere) Charaktere wie zum Beispiel [Elias Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/C/ThiefC4Pixel.png)
-  - Anna: Gegen schwarze Charaktere bzw. einfarbige Charaktere => mehr Details und Farbvarianz, wie zum Beispiel bei [Annas Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) (auch hellere Farben, nicht nur dunkelgrün und schwarz)
+  - Elias: für einfarbige (schlichtere) Charaktere wie zum Beispiel [Elias Entwurf](/TrueDoctor/ratatosk/blob/animation/animation/Designs/Character/Thief/C/ThiefC4Pixel.png)
+  - Anna: Gegen schwarze Charaktere bzw. einfarbige Charaktere => mehr Details und Farbvarianz, wie zum Beispiel bei [Annas Entwurf](/TrueDoctor/ratatosk/blob/animation/animation/Designs/Character/Thief/H/ThiefH.png) (auch hellere Farben, nicht nur dunkelgrün und schwarz)
   - Moritz: 
       - Schlägt vor, evtl. auf Farben, Geometrie konzentrieren => Charaktere eher abstrakt als natürlich evtl. einfarbig, wobei sich die Map der Farbe anpasst (z.B. Geometry Dash bzw. Hexagon)
-      - meisten Entwürfe bis jetzt keine (wirkliche) Pixelart (z.B. [Annas Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) von weitem fast wie ungepixelt)
+      - meisten Entwürfe bis jetzt keine (wirkliche) Pixelart (z.B. [Annas Entwurf](/TrueDoctor/ratatosk/blob/animation/animation/Designs/Character/Thief/H/ThiefH.png) von weitem fast wie ungepixelt)
       - Genauso wie Anna gegen schwarze Charaktere
       - Will Artstyle
       - Shortcut für Kunst
   - Dennis: Auch für mehr Details und bessere Pixelgrafik
-  - Jan: bei [Dennis Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/I/ThiefIPixel.png) Farbvarianz gut
+  - Jan: bei [Dennis Entwurf](/TrueDoctor/ratatosk/blob/animation/animation/Designs/Character/Thief/I/ThiefIPixel.png) Farbvarianz gut
 - **Eingrenzung des Charakteraussehens des Diebes\*der Diebin**
   - Mehrzahl für eher menschlichen aussehenden Dieb\*Diebin (Moritz immer noch für abstrakt)
   - Frage nach zeitlichem aussehen des Diebes\*der Diebin (Fantasy, Gegenwärtig, Futuristisch)
     - Fantasy: Mehrheit für traditionelles Aussehen (Umhang, Kapuze, verschleiert, Dolch, etc.) (findet Moritz langweilig)
-    - Gegenwart: Idee Richtung Panzerknacker (angedeutet durch [Elias Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/G/ThiefGPixel.png))
+    - Gegenwart: Idee Richtung Panzerknacker (angedeutet durch [Elias Entwurf](/TrueDoctor/ratatosk/blob/animation/animation/Designs/Character/Thief/G/ThiefGPixel.png))
     - Futuristisch: Noch keine Entwürfe oder konkreten Ideen => eher schwierig
   - **TODO** gegenwärtigen Charakter Entwerfen (Design)
   - **TODO** mehr Fantasy-Entwürfe im traditionellen Stil
