@@ -6,7 +6,7 @@ Es wird ohne [emscripten](https://en.wikipedia.org/wiki/Emscripten) kompiliert, 
 
 ### Entwicklungsort
 wasm-branch:
-https://github.com/TrueDoctor/DiscoBot/tree/wasm/webhogg/wasm
+https://github.com/TrueDoctor/ratatosk/tree/wasm
 
 ### Support
 Aktuell wird leider *nicht* Firefox (selbst nicht die nightly versionen) unterstützt, weil dieser keine ausreichend ausgeprägte Unterstützung für die OffscreenCanvas-Technologie bietet.
@@ -22,7 +22,7 @@ Es werden nur folgende Dinge benötigt:
 - das [binaryen](https://github.com/webassembly/binaryen)-Paket (`binaryen-git` im AUR, :warning: Achtet darauf, dass euer Paketmanager eine möglichst neue Version ausliefert) für `wasm-opt`
 - ein webserver (python geht natürlich auch)
 
-Ihr kloniert euch das Projekt mit `git clone git@github.com:TrueDoctor/DiscoBot`.
+Ihr kloniert euch das Projekt mit `git clone git@github.com:TrueDoctor/ratatosk`.
 Nun geht ihr auf den gewünschten Branch. Im Pfad `webhogg/client` liegt das webhogg Frontend.
 Dort muss nur einmal die Datei `build` ausgeführt werden (`./build` oder `sh build`).
 Fertig! Jetzt muss nur noch ein Server gehostet werden.
@@ -423,9 +423,9 @@ Ohne diese "Optimierung" funktionier auch wieder alles.
 Den Allocator muss man aber trotzdem überschreiben.
 Um das Projekt neu zu strukturieren, schreiben wir den Code neu unter [`/webhogg/client/`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client), ist ja schließlich noch nicht viel.\
 Wir haben jetzt 3 Crates:
-- [`webhogg-wasm-graphics`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client/graphics)
-- [`webhogg-wasm-logic`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client/logic)
-- [`webhogg-wasm-shared`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client/shared)
+- [`webhogg-wasm-graphics`](/TrueDoctor/ratatosk/tree/wasm/client/graphics)
+- [`webhogg-wasm-logic`](/TrueDoctor/ratatosk/tree/wasm/client/logic)
+- [`webhogg-wasm-shared`](/TrueDoctor/ratatosk/tree/wasm/client/shared)
 
 In `webhogg-wasm-shared` steht jetzt ein Allocator:
 ```rust
