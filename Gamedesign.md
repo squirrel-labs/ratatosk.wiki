@@ -6,21 +6,23 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 * Wie bewegen sich die Charaktere?
 * Was sind besondere Eigenschaften und Fähigkeiten?
 
-Strichmännchen Grafik    
- * Zauberer Zauberfaust    
- * Fechter    
- * Dieb Rauchbombe werfen - Messer kämpfen Dolch werfen    
- * Schild    
- * Gladiator setting    
- * Assassin    
- * Priester    
- * Zombie (Waffe: er nimmt seinen linken Arm in die rechte Hand und vermöbelt damit seine Gegner)
- *    
+***
+
+### Strichmännchen Grafik  
+  
+|Charakter\*in|Fähigkeiten|
+|-|-|
+|Zauberer     |Zauberfaust|
+|Fechter      ||
+|Dieb         |Rauchbombe werfen - Messer kämpfen Dolch werfen|
+|Schildträger ||
+|Gladiator    | setting|
+|Assassin     ||
+|Priester     ||    
+|Zombie       | Waffe: er nimmt seinen linken Arm in die rechte Hand und vermöbelt damit seine Gegner |
      
- Settings:    
+### Settings:    
  * Castle    
  * Futuristisch    
  * gutes Steampunk    
-     
-     
- Timehogg  
+ * Timehogg  
