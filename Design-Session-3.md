@@ -62,7 +62,7 @@ TOP 3: Logos
 * Jil: Logos invertieren, vielleicht fallem einem sachen auf, die komisch sind
 * Logos: in 10m ganz viele designs aufmalen und fremden personen zeigen, da das erste 1/50s entscheidend
 
-Ende: 17:00
+Ende: 17:13
 
 Top 4: Anmutungskriterien
 * spaßig                    
