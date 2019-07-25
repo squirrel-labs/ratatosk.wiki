@@ -14,7 +14,7 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 |-|-|
 |Zauberer     |Zauberfaust|
 |Fechter      |Fechtschwert|
-|Dieb         |Rauchbombe werfen - Messer kämpfen Dolch werfen|
+|Dieb         |Rauchbombe werfen - Messer kämpfen Dolch werfen; Geldsack als Waffe|
 |Schildträger ||
 |Gladiator    | setting|
 |Assassin     ||
