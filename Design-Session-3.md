@@ -9,12 +9,12 @@ Als Treffpunkt ist die Info-Bib Raum 001.6 (bereits reserviert) ausgewählt.
 3. **Optional:** Logodesign eingrenzen
 
 Anwesende:
-*Elias
-*Jan
-*Dennis
-*Jaques
-*Jil
-*Anna
+* Elias
+* Jan
+* Dennis
+* Jaques
+* Jil
+* Anna
 
 Redeleitung: Elias \
 Protokoll: Dennis
@@ -23,26 +23,26 @@ Beginn: 16:17 \
 
 TOP 1: Fähigkeiten des Diebes.
 
-Elias: Design soll sich auf den Fähigkeiten ableiten
+Elias: Design soll sich auf den Fähigkeiten ableiten \
 Review der Entwürfe -> Feedback von **professioneller** grafik designerin
 
-*Jan: Gegner mit Haken heranholen
-*Elias: Dieb hat Dolch (1/2) mit kürzerer länge. Eine Rauchbombe.
-*Jan: Zum dieb passt ein Dolch besser
-*Jaques: Dieb mit Geldsack
-*Jil: Beutel ist logisch, auf rücken sieht aus wie Weihnachtsmann
-*Dennis: Vielleicht Elias Entwurf als Assasin verwerten
-*Jil: Unterscheidung von Dieb und Assasin durch Gegenstände
-*Dennis: Möglich Dieb moderner zu gestalten um ihn vom Assasin zu differenzieren
-*Jaques: Wirft inspiriation ein
-*Jil: Ein Mood board ist eine Sammlung von Bildquellen, die etwas mit dem Projekt zu tun haben (Farbpaletten, ähnliche Biler, ...) 
-*TODO Elias machen!!!
-*Jil: Beim designen, immer wieder auf das charakter bord schauen, wenn man nicht mehr weiter weiß
-*Für die Chars Farbpaletten festlegen
-*Jil: Beim schatten erstellen nicht mit grau übermalen, sondern mit einer anderen Farbe
-*Jil: Lichtquelle einzeichnen
-*Jaques: Kette am Bein, Sack als Waffe
-Jan: Dann würde aber jeder char nur mit seinem Alleinstellungsmerkmal zuschlagen
+* Jan: Gegner mit Haken heranholen
+* Elias: Dieb hat Dolch (1/2) mit kürzerer länge. Eine Rauchbombe.
+* Jan: Zum dieb passt ein Dolch besser
+* Jaques: Dieb mit Geldsack
+* Jil: Beutel ist logisch, auf rücken sieht aus wie Weihnachtsmann
+* Dennis: Vielleicht Elias Entwurf als Assasin verwerten
+* Jil: Unterscheidung von Dieb und Assasin durch Gegenstände
+* Dennis: Möglich Dieb moderner zu gestalten um ihn vom Assasin zu differenzieren
+* Jaques: Wirft inspiriation ein
+* Jil: Ein Mood board ist eine Sammlung von Bildquellen, die etwas mit dem Projekt zu tun haben (Farbpaletten, ähnliche Biler, ...) 
+* TODO Elias machen!!!
+* Jil: Beim designen, immer wieder auf das charakter bord schauen, wenn man nicht mehr weiter weiß
+* Für die Chars Farbpaletten festlegen
+* Jil: Beim schatten erstellen nicht mit grau übermalen, sondern mit einer anderen Farbe
+* Jil: Lichtquelle einzeichnen
+* Jaques: Kette am Bein, Sack als Waffe
+* Jan: Dann würde aber jeder char nur mit seinem Alleinstellungsmerkmal zuschlagen
 
 TOP 2: Verfeinerung des Designs
 * Jil: potenziell geschlechtlich ambivalente Chars um doppelte Arbeit zu vermeiden.
