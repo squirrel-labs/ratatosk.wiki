@@ -8,12 +8,12 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 
 ***
 
-### Strichmännchen Grafik  
+### Charaktere
   
 |Charakter\*in|Fähigkeiten|
 |-|-|
 |Zauberer     |Zauberfaust|
-|Fechter      ||
+|Fechter      |Fechtschwert|
 |Dieb         |Rauchbombe werfen - Messer kämpfen Dolch werfen|
 |Schildträger ||
 |Gladiator    | setting|
