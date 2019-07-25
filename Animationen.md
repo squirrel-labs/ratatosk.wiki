@@ -14,7 +14,7 @@ Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDocto
 
 **Wichtig:** Dies ist eine **Designaufgabe**! Es geht noch nicht darum, Animationen für die Entwürfe zu erstellen. Das kommt später!
 
-Elias hat Texturen und Animationen für die Entwürfe im animation-branch hochgeladen: https://github.com/TrueDoctor/ratatosk/tree/animation/webhogg/animation/Designs. \
+Elias hat Texturen und Animationen für die Entwürfe im animation-branch hochgeladen: https://github.com/TrueDoctor/ratatosk/tree/animation/ratatosk/animation/Designs. \
 Ihr könnt die darin enthaltene *stehen*-Animation selbstverständlich auch auf euren Entwurf anwenden. Ihr brauch lediglich die Dateien in *DragenBonesPro* zu importieren und könnt die Knochentexturen mit euren austauschen.
 
 ***

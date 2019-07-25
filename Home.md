@@ -5,7 +5,7 @@
 ## Wilkommen zum DiscoBot-Projekt
 
 Hier sind die relevanten Subkategorien
-* [Projektübersicht von Webhogg](/TrueDoctor/ratatosk/wiki/Übersicht---Webhogg)
+* [Projektübersicht von Ratatosk](/TrueDoctor/ratatosk/wiki/Übersicht---Ratatosk)
 
 ## Brainstorming Sessions
 1. [Erste Session](/TrueDoctor/ratatosk/wiki/Brainstorming-1) (unbekanntes Datum)

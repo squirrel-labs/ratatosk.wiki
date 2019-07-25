@@ -23,7 +23,7 @@ Es werden nur folgende Dinge benötigt:
 - ein webserver (python geht natürlich auch)
 
 Ihr kloniert euch das Projekt mit `git clone git@github.com:TrueDoctor/ratatosk`.
-Nun geht ihr auf den gewünschten Branch. Im Pfad `webhogg/client` liegt das webhogg Frontend.
+Nun geht ihr auf den gewünschten Branch. Im Pfad `ratatosk/client` liegt das ratatosk Frontend.
 Dort muss nur einmal die Datei `build` ausgeführt werden (`./build` oder `sh build`).
 Fertig! Jetzt muss nur noch ein Server gehostet werden.
 Am einfachsten geht das über das Python-Modul `http.server`, also ruft ihr `python3 -m http.server <port>` laufen
@@ -96,11 +96,11 @@ Und YAAAY 🎉 wir haben einen `RuntimeError`:
 Uncaught (in promise) RuntimeError: unreachable
     at wasm-function[67]:445
     at wasm-function[28]:15
-    at Function.__exports.start_graphics (http://localhost:8080/bin/webhogg-wasm.js:28:21)
+    at Function.__exports.start_graphics (http://localhost:8080/bin/ratatosk-wasm.js:28:21)
     at http://localhost:8080/pkg/worker.js:11:26
 (anonymous) @ wasm-0004bcba-67:195
 (anonymous) @ wasm-0004bcba-28:8
-__exports.start_graphics @ webhogg-wasm.js:28
+__exports.start_graphics @ ratatosk-wasm.js:28
 (anonymous) @ worker.js:11
 Promise.then (async)
 onmessage @ worker.js:8
@@ -421,13 +421,13 @@ impl<T> RawVec<T, Global> {
 Der Fehler war all die Zeit das optimizer flag `--remove-memory`.
 Ohne diese "Optimierung" funktionier auch wieder alles.
 Den Allocator muss man aber trotzdem überschreiben.
-Um das Projekt neu zu strukturieren, schreiben wir den Code neu unter [`/webhogg/client/`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client), ist ja schließlich noch nicht viel.\
+Um das Projekt neu zu strukturieren, schreiben wir den Code neu unter [`/ratatosk/client/`](/TrueDoctor/DiscoBot/tree/wasm/ratatosk/client), ist ja schließlich noch nicht viel.\
 Wir haben jetzt 3 Crates:
-- [`webhogg-wasm-graphics`](/TrueDoctor/ratatosk/tree/wasm/client/graphics)
-- [`webhogg-wasm-logic`](/TrueDoctor/ratatosk/tree/wasm/client/logic)
-- [`webhogg-wasm-shared`](/TrueDoctor/ratatosk/tree/wasm/client/shared)
+- [`ratatosk-wasm-graphics`](/TrueDoctor/ratatosk/tree/wasm/client/graphics)
+- [`ratatosk-wasm-logic`](/TrueDoctor/ratatosk/tree/wasm/client/logic)
+- [`ratatosk-wasm-shared`](/TrueDoctor/ratatosk/tree/wasm/client/shared)
 
-In `webhogg-wasm-shared` steht jetzt ein Allocator:
+In `ratatosk-wasm-shared` steht jetzt ein Allocator:
 ```rust
 impl MutableAllocator {
     unsafe fn alloc(&mut self, layout: Layout) -> *mut u8 {

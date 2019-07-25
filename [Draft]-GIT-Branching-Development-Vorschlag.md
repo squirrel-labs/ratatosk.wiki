@@ -22,7 +22,7 @@ Auch wenn ich durch zeitliche Constraints in den letzten Wochen nicht viel beitr
 relativ regelmässig die Änderungen im Repository beobachtet und dabei sind mir u.a. folgende Punkte aufgefallen
 (in den folgenden Ansätzen werde ich meine Verbesserungsvorschläge genauer beschreiben):
 
-* Es wurde sehr autark auf verschiedenen Branches gearbeitet (siehe `webhogg` und `wasm`), was zu einer
+* Es wurde sehr autark auf verschiedenen Branches gearbeitet (siehe `ratatosk` und `wasm`), was zu einer
   starken Divergenz der Branches geführt hat. Diese erhöht das Risiko, dass eine Zusammenführung
   in ein releasefähiges Paket auf `master` zu Komplikationen führt. Noch dazu wurde regelmässig gemerged,
   was insbesondere bei Feature- bzw. Topicbranches zu einer vermeidbaren Verkomplikation der Historie führte.
