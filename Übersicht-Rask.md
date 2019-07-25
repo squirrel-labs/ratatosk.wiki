@@ -8,7 +8,7 @@ Es hat allerdings einige Nachteile:
 
 Ziel des Projektes ist es, eine dem Spielgefühl nachempfundene Adaption zu entwickeln.
 
-Szenario: Ich schicke einem/einer Kommiliton*In in der Vorlesung einen Hyperlink, während gerade die Tafel geputzt wird und wir spielen eine Runde Webhogg.
+Szenario: Ich schicke einem/einer Kommiliton*In in der Vorlesung einen Hyperlink, während gerade die Tafel geputzt wird und wir spielen eine Runde Rask.
 
 Koordiniert wird das ganze über einen gemeinsamen [Discord Server](https://discord.gg/eUFYnBM)
 
