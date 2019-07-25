@@ -5,8 +5,8 @@
 >       [Sessions Liste :page_with_curl:](/TrueDoctor/ratatosk/wiki/Home#user-content-brainstorming-sessions) \
 >       [Letzte Session :arrow_backward:](/TrueDoctor/ratatosk/wiki/Brainstorming-6) \
 >       [Nächste Session :arrow_forward:](/TrueDoctor/ratatosk/wiki/Brainstorming-7) \
->       [Last Design-Session :point_left:](/TrueDoctor/ratatosk/wiki/Design-Session-2) \
->       [Next Design-Session :point_right:](/TrueDoctor/ratatosk/wiki/Design-Session-3) \
+>       [Last Design-Session :point_left:](/TrueDoctor/ratatosk/wiki/Design-Session-3) \
+>       [Next Design-Session :point_right:](/TrueDoctor/ratatosk/wiki/Design-Session-4) \
 > **Design**: \
 >       [Sound :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign) \
 >       [Grafikdesign :person_fencing:](/TrueDoctor/ratatosk/wiki/Grafikdesign) \
