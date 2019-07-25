@@ -10,7 +10,7 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 
 ### Charaktere
   
-|Charakter\*in|Fähigkeiten|
+|Charakter|Fähigkeiten|
 |-|-|
 |Zauberer     |Zauberfaust|
 |Fechter      |Fechtschwert|
