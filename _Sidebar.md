@@ -7,7 +7,6 @@
 >       [Nächste Session :arrow_forward:](/TrueDoctor/ratatosk/wiki/Brainstorming-7) \
 >       [Last Design-Session :point_left:](/TrueDoctor/ratatosk/wiki/Design-Session-2) \
 >       [Next Design-Session :point_right:](/TrueDoctor/ratatosk/wiki/Design-Session-3) \
->       [Namensänderung :pencil2:](/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) \
 > **Design**: \
 >       [Sound :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign) \
 >       [Grafikdesign :person_fencing:](/TrueDoctor/ratatosk/wiki/Grafikdesign) \
