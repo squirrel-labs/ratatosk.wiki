@@ -7,7 +7,9 @@ Als Treffpunkt ist die Info-Bib Raum 001.6 (bereits reserviert) ausgewählt.
 1. Fähigkeiten (und damit verbundenes Design) des Diebs klären
 2. Eingrenzen des Charakteraussehens des Diebes anhand gegebener Entwürfe
 3. **Optional:** Logodesign eingrenzen
+> **Eingeschoben:** 4. Anmutungskriterien
 
+## Protokoll
 Anwesende:
 * Elias
 * Jan
@@ -17,56 +19,55 @@ Anwesende:
 * Anna
 
 Redeleitung: Elias \
-Protokoll: Dennis
+Protokoll: Dennis \
+Beginn: 16:17 Uhr
 
-Beginn: 16:17 \
+***
 
-TOP 1: Fähigkeiten des Diebes.
+### TOP 1: *Fähigkeiten des Diebes*
 
 Elias: Design soll sich auf den Fähigkeiten ableiten \
-Review der Entwürfe -> Feedback von **professioneller** grafik designerin
+Review der Entwürfe -> Feedback von **professioneller** Grafikdesignerin
 
 * Jan: Gegner mit Haken heranholen
-* Elias: Dieb hat Dolch (1/2) mit kürzerer länge. Eine Rauchbombe.
-* Jan: Zum dieb passt ein Dolch besser
+* Elias: Dieb hat Dolch (1/2) mit kürzerer Länge. Eine Rauchbombe.
+* Jan: Zum Dieb passt ein Dolch besser
 * Jaques: Dieb mit Geldsack
 * Jil: Beutel ist logisch, auf rücken sieht aus wie Weihnachtsmann
-* Dennis: Vielleicht Elias Entwurf als Assasin verwerten
-* Jil: Unterscheidung von Dieb und Assasin durch Gegenstände
-* Dennis: Möglich Dieb moderner zu gestalten um ihn vom Assasin zu differenzieren
-* Jaques: Wirft inspiriation ein
-* Jil: Ein Mood board ist eine Sammlung von Bildquellen, die etwas mit dem Projekt zu tun haben (Farbpaletten, ähnliche Biler, ...) 
-* TODO Elias machen!!!
-* Jil: Beim designen, immer wieder auf das charakter bord schauen, wenn man nicht mehr weiter weiß
-* Für die Chars Farbpaletten festlegen
-* Jil: Beim schatten erstellen nicht mit grau übermalen, sondern mit einer anderen Farbe
+* Dennis: Vielleicht Elias Entwurf als Assassine verwerten
+* Jil: Unterscheidung von Dieb und Assassine durch Gegenstände
+* Dennis: Möglich Dieb moderner zu gestalten um ihn vom Assassine zu differenzieren
+* Jaques: Wirft Inspiration ein
+* Jil: Ein Moodboard ist eine Sammlung von Bildquellen, die etwas mit dem Projekt zu tun haben (Farbpaletten, ähnliche Bilder, ...) 
+* **TODO** Elias machen!!!
+* Jil: Beim designen, immer wieder auf das Charakterbord schauen, wenn man nicht mehr weiter weiß
+* Für die Charaktere Farbpaletten festlegen
+* Jil: Beim Schatten erstellen nicht mit grau übermalen, sondern mit einer anderen Farbe
 * Jil: Lichtquelle einzeichnen
 * Jaques: Kette am Bein, Sack als Waffe
-* Jan: Dann würde aber jeder char nur mit seinem Alleinstellungsmerkmal zuschlagen
+* Jan: Dann würde aber jeder Charakter nur mit seinem Alleinstellungsmerkmal zuschlagen
 
-TOP 2: Verfeinerung des Designs
-* Jil: potenziell geschlechtlich ambivalente Chars um doppelte Arbeit zu vermeiden.
-* Dennis: Experimentierfreudigkeit erlauben und nicht auf geschlechter festsetzen
-* *Jaques fügt inspiration in den Discord ein*
-* Jil: Beginnen mit einem Moodboard für jeden Char. Erst entscheiden, dann designen.
-* Dennis: einfach mal moodboard erstellen
-* Anna: Festlegung, welche chars wir wollen, damit man sich potenziell doppelte Arbeit spart
-* Jil: Nutzt pinterest, es ist toll!!!!
+### TOP 2: *Verfeinerung des Designs*
+* Jil: potenziell geschlechtlich ambivalente Charaktere um doppelte Arbeit zu vermeiden.
+* Dennis: Experimentierfreudigkeit erlauben und nicht auf Geschlechter festsetzen
+* *Jaques fügt Inspiration in den Discord ein*
+* Jil: Beginnen mit einem Moodboard für jeden Charakter. Erst entscheiden, dann designen.
+* Dennis: einfach mal Moodboard erstellen
+* Anna: Festlegung, welche Charaktere wir wollen, damit man sich potenziell doppelte Arbeit spart
+* Jil: Nutzt Pinterest, es ist toll!!!!
 * Elias: Fähigkeiten?
-* Jil: Um chars zu seperieren, verschiedene Hauptfarben. -> Schattenregel (char auch ohne farben erkennbar) 
+* Jil: Um Charaktere zu separieren, verschiedene Hauptfarben. -> Schattenregel (Charakter auch ohne Farben erkennbar) 
 
-
-TOP 3: Logos
+### TOP 3: *Logos*
 * Logos sollten auch klein funktionieren -> evtl. nur kopf oder Schwanz
 * Elias findet Schwänze cool
-* Jil: Logos invertieren, vielleicht fallem einem sachen auf, die komisch sind
-* Logos: in 10m ganz viele designs aufmalen und fremden personen zeigen, da das erste 1/50s entscheidend
+* Jil: Logos invertieren, vielleicht fallen einem Sachen auf, die komisch sind
+* Logos: in 10m ganz viele Designs aufmalen und fremden Personen zeigen, da das erste 1/50s entscheidend
 
-Ende: 17:13
-
-Top 4: Anmutungskriterien
+### Top 4: *Anmutungskriterien*
 * spaßig                    
 * schnell
 * bunt 
 * retro
 
+Ende: 17:13 Uhr
