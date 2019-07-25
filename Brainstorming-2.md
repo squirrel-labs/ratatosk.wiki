@@ -58,19 +58,16 @@ Protokoll: [Jan](https://github.com/natrixaeria), [Niklas](https://github.com/ko
 - Moritz: Würde erst den Artstyle festlegen
 - [Elias](https://github.com/EliasSchaut): Stellt seine Animation vor
 - [Elias](https://github.com/EliasSchaut): Frage ist, in welche richtung wir gehen wollen
-- [Niklas](https://github.com/konsumlamm): Zauberer, der Feuer schießt?
-- Alle: Aber wir wollen Nahkampf
 - [Niklas](https://github.com/konsumlamm): Verschiedene Charaktere mit gleichem Artstyle?
 - Moritz: Wir wollen aber schon keinen Klon von Nidhogg
 - [Dennis](https://github.com/TrueDoctor): Wir wollen keinen Fernkampf
 - [Dennis](https://github.com/TrueDoctor): Fähigkeiten
-- [Dennis](https://github.com/TrueDoctor): Dash?
-- [Dennis](https://github.com/TrueDoctor): Stomp? Stampfattake mit Druckwelle
-- [Dennis](https://github.com/TrueDoctor): Könnte auch mit zauberei vereinigt werden
+- [Dennis](https://github.com/TrueDoctor): Dash? Stomp? Stampfattake mit Druckwelle
+- [Dennis](https://github.com/TrueDoctor): Könnte auch mit Zauberei vereinigt werden
 - [Dennis](https://github.com/TrueDoctor): Erklärt Spielmechanik von Nidhogg
 - [Dennis](https://github.com/TrueDoctor): Schwert werfen ist in Nidhogg cool, wollen wir auch so ähnlich
 - [Dennis](https://github.com/TrueDoctor): Wir haben Grafikmodelle, die runtergescalet werden 
-- Böser Moritz: [will ins Tutorium gehen](https://www.youtube.com/watch?v=X18mUlDddCc): Ganz böse
+- Böser Moritz: [will ins Tutorium gehen](https://www.youtube.com/watch?v=X18mUlDddCc)
 - [Elias](https://github.com/EliasSchaut): Macht eine Einladung ins Discord in die MetaGruppe
 - [Dennis](https://github.com/TrueDoctor): Vorschläge Sammeln
 - [Elias](https://github.com/EliasSchaut): einen auf Stickman machen, Strichmännchen mit Gelenken
@@ -91,13 +88,11 @@ Protokoll: [Jan](https://github.com/natrixaeria), [Niklas](https://github.com/ko
 - [Elias](https://github.com/EliasSchaut): Viel Skillbasierter: einmal nicht aufgepasst ⇒ Tot!
 - Moritz: Stimmt, würde sonst das spiel verlangsamen
 - [Jan](https://github.com/NatrixAeria): Dieb finde ich cool
-- Moritz: Spielt Nidhogg
-- [Elias](https://github.com/EliasSchaut) + [Dennis](https://github.com/TrueDoctor): erklären ihm dabei das Spiel weiter
 - [Jan](https://github.com/NatrixAeria): Bumerang Modus ist cool
 - [Dennis](https://github.com/TrueDoctor): Modi sind meh...
 - [Elias](https://github.com/EliasSchaut): Modi muss man balancen
-         und bumerang ist geklaut
-- [Dennis](https://github.com/TrueDoctor): Man muss dem Spieler wenig chance geben, auf das Spiel sauer zu sein
+         und Bumerang ist geklaut
+- [Dennis](https://github.com/TrueDoctor): Man muss dem Spieler wenig Chance geben, auf das Spiel sauer zu sein
            , also das Spiel darf nicht buggy werden
 - [Dennis](https://github.com/TrueDoctor): Will ein elaboriertes Hitbox system
 - Moritz: Ideen?
@@ -111,10 +106,9 @@ Protokoll: [Jan](https://github.com/natrixaeria), [Niklas](https://github.com/ko
 - [Dennis](https://github.com/TrueDoctor): Fragen sind: Fähigkeiten, Artstyle
 - Moritz: Gladiator
 - [Elias](https://github.com/EliasSchaut): Assasine
-- Moritz: GLAAADIIIAAAATTTOOOREEEENNN!!!
 - [Elias](https://github.com/EliasSchaut): Priester
 - Moritz: Soll sinn haben
-- Moritz: Trollgame mit memecharakteren: Rupp, Leonid, …
+- Moritz: Trollgame mit Memecharakteren: Rupp, Leonid, …
 - [Dennis](https://github.com/TrueDoctor): Priester, wie siehts mit Nahkampf aus?
 - [Dennis](https://github.com/TrueDoctor): An Nidhogg ist schneller Schlagabtausch cool
 - [Dennis](https://github.com/TrueDoctor): Fernkampf ist lahm
@@ -157,7 +151,6 @@ Protokoll: [Jan](https://github.com/natrixaeria), [Niklas](https://github.com/ko
 - [Dennis](https://github.com/TrueDoctor): Assasine:
 - [Elias](https://github.com/EliasSchaut): Dolch
 - [Dennis](https://github.com/TrueDoctor): Magier kann feuerball schießen und Zauberstab verbrennt
-- Alle: [Niklas](https://github.com/konsumlamm) macht nächstes mal Protokoll
 - [Elias](https://github.com/EliasSchaut): Assasine kann nur von Hinten töten
 - [Dennis](https://github.com/TrueDoctor): Schildtyp: Der Schildboy
 - [Elias](https://github.com/EliasSchaut): Kann sich hinter dem Schild verstecken und nur von vorne tötbar
