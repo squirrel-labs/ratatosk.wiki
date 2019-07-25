@@ -27,11 +27,6 @@ Momentan findet lediglich eine Unterteilung zwischen Design und Programmierung s
 ### Programmierung Brainstorming
 1. [Erste Programmierung-Session](/TrueDoctor/ratatosk/wiki/Programmierung-Session-1) (angesetzt am 15.07.2019)
 
-## Namensänderung
-Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Klon!
-
-Deshalb können [Vorschläge](https://github.com/TrueDoctor/ratatosk/wiki/Namens%C3%A4nderung) für Namen abgeben werden. In einem zukünftigen Brainstorming werden dann über die Vorschläge abgestimmt.
-
 ## Mitmachen
 Ihr wollt am Projekt teilhaben, dann ist das kein Problem!
 Unter folgendem Link könnt ihr euch [eintragen](https://doodle.com/poll/vtb8feu47np7ry5s), um am Projekt mitzuwirken. 
