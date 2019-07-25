@@ -31,7 +31,7 @@ Begin: 17:42
 - Niklas: Cargo.toml gefixt; will an bone_cake arbeiten (mit Dennis)
 - Jan: Double-Buffer implenentiert (fast)
 - Anna: Entwürfe gemacht und verbessert (Logos und moderne Diebin)
-- Dennis: Rust gelernt (nächster Step: [Rustonomicon](https://doc.rust-lang.org/nomicon/), Websockets implenentiert
+- Dennis: Rust gelernt (nächster Step: [Rustonomicon](https://doc.rust-lang.org/nomicon/)), Websockets implenentiert
 - Elias: Entwürfe gemacht
 - Samuel: An Dingen gearbeitet, aber nichts fertig bekommen
 
