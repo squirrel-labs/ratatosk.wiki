@@ -4,5 +4,6 @@ Als Treffpunkt ist die Info-Bib Raum 001.6 (bereits reserviert) ausgewählt.
 Über Zeit und Ort kann aber jederzeit in Discord diskutiert werden.
 
 ## Tops
-1. Über das zukünftige Logo des Spiels diskutieren
-1. Eingrenzen des Charakteraussehens des Diebes anhand gegebener Entwürfe
+1. Fähigkeiten (und damit verbundenes Design) des Diebs klären
+2. Eingrenzen des Charakteraussehens des Diebes anhand gegebener Entwürfe
+3. **Optional:** Logodesign eingrenzen
