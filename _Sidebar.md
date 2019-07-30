@@ -11,7 +11,7 @@
 >       [Sound :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign) \
 >       [Grafikdesign :person_fencing:](/TrueDoctor/ratatosk/wiki/Grafikdesign) \
 >       [Animationen :film_strip:](/TrueDoctor/ratatosk/wiki/Animationen) \
->       [Gamelogik :memo:](https://github.com/TrueDoctor/ratatosk/wiki/Gamedesign) \
+>       [Gamedesign :memo:](https://github.com/TrueDoctor/ratatosk/wiki/Gamedesign) \
 > **Programmierung**: \
 >       [Gamelogik :gear:](/TrueDoctor/ratatosk/wiki/Gamelogik) \
 >       [Frontend :space_invader:](/TrueDoctor/ratatosk/wiki/Frontend) \
