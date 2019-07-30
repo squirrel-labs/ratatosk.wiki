@@ -10,6 +10,6 @@ Alternativ dazu steht nun der 05.08.2019 zur verfügung!
 0. Berichte
 1. Diskutieren über Charaktereigenschaften bzw. Fähigkeiten (nicht nur Dieb\*in, allgemein!) für richtiges Balancing
 2. Nutzen einer Art Design Document * debattieren, ggf erste Ideen sammeln  
- 1. Sich mit Jan streiten was jetzt eigentlich die Definition von bindend ist
+2.1 Sich mit Jan streiten was jetzt eigentlich die Definition von bindend ist
 
 \* Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
