@@ -6,14 +6,16 @@ Es hat allerdings einige Dinge, die uns nicht gefallen:
 2. Tastatureingaben im lokalen Multiplayer werden durch zu viele gleichzeitig gedrückte **Tasten blockiert**
 3. nicht alle möchten sich Spiele **kaufen**
 
-#### Problem 1 **Plattformunabhängigkeit**
+***
+
+#### Problem 1: *Plattformunabhängigkeit*
 Um maximale Plattformunabhängigkeit bieten zu können wollen wir unser Spiel im **Web** bereitstellen, das bedeutet **alle** können dieses Spiel spielen solange sie einen kompatiblen Browser zur Verfügung haben und eine Verbindung zum Server herstellen können. \
 **Szenario:** Ich schicke Freunden in der Vorlesung einen Hyperlink, während gerade die Tafel geputzt wird \> und wir spielen eine Runde Rask.
 
-#### Problem 2 **Tastaturblockade**
+#### Problem 2: *Tastaturblockade*
 Wir können natürlich keine Hardwareprobleme fixen, aber da nun alle problemlos über ihre eigenen Geräte spielen können, wird es auch keine Probleme mehr mit Tastaturblockaden geben.
 
-#### Problem 3 **Kosten**
+#### Problem 3: *Kosten*
 Der Quellcode und die Mitarbeit an diesem Projekt sind frei. Das Ziel dieses Projekts ist **nicht Geld** sonder Spaß. \
 Es steht allen frei, sich auf eigene Verantwortung einen eigenen Rask-Server aufzusetzen und bereits gehostete Angebote wahrzunehmen.
 
