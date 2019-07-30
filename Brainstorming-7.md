@@ -12,4 +12,4 @@ Alternativ dazu steht nun der 05.08.2019 zur verfügung!
 2. Nutzen einer Art Design Document * debattieren, ggf erste Ideen sammeln
 2.1 Sich mit Jan streiten was jetzt eigentlich die Definition von bindend ist
 
-* Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
+\* Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
