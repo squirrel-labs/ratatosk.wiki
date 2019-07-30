@@ -36,7 +36,7 @@ Koordiniert wird das ganze über einen gemeinsamen **[:video_game: Discord Serve
 |[Leveldesign :european_castle:](/TrueDoctor/ratatosk/wiki/Leveldesign)    ||
 
 ## Anmutungskriterien
-In der 3. Brainstorming-Session haben wir uns darauf geeinigt, mit welchen Adjektiven wir unser Projekt beschreiben möchten. Wir haben uns auf folgende Begriffe geeinigt:
+In der 3. Brainstorming-Session haben wir uns auf Adjektive geeinigt, mit denen wir unser Projekt beschreiben möchten. Wir haben uns auf folgende Begriffe geeinigt:
 
 <table>
   <tr>
