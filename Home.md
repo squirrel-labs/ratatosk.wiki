@@ -2,7 +2,7 @@
 **Jedes Projektmitglied ist dazu aufgefordert, diese Wiki zu bearbeiten.**
 **Sie entwickelt sich zusammen mit diesem Projekt.**
 
-## Wilkommen zum DiscoBot-Projekt
+## Wilkommen zum Ratatosk-Projekt
 
 Hier sind die relevanten Subkategorien
 * [Projektübersicht von Ratatosk](/TrueDoctor/ratatosk/wiki/Übersicht-Rask)
@@ -14,7 +14,7 @@ Hier sind die relevanten Subkategorien
 4. [Vierte Session](/TrueDoctor/ratatosk/wiki/Brainstorming-4) (angesetzt am 08.07.2019)
 5. [Fünfte Session](/TrueDoctor/ratatosk/wiki/Brainstorming-5) (angesetzt am 15.07.2019)
 6. [Sechste Session](/TrueDoctor/ratatosk/wiki/Brainstorming-6) (angesetzt am 22.07.2019)
-7. [Siebte Session](/TrueDoctor/ratatosk/wiki/Brainstorming-7) (angesetzt am 29.07.2019)
+7. [Siebte Session](/TrueDoctor/ratatosk/wiki/Brainstorming-7) (angesetzt am 05.08.2019)
 
 ## Gruppen Brainstorming
 Neben allgemeinen Brainstorming Sessions ist es auch wichtig, sich auch in den kleineren Gruppen zu treffen und auszutauschen. \
