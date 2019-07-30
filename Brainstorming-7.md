@@ -9,3 +9,4 @@ Alternativ dazu steht nun der 05.08.2019 zur verfügung!
 ## Tops
 0. Berichte
 1. Diskutieren über Charaktereigenschaften bzw. Fähigkeiten (nicht nur Dieb\*in, allgemein!) für richtiges Balancing
+2. Nutzen eines Document debattieren, erste Ideen sammeln 
