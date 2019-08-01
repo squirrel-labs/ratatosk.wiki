@@ -12,7 +12,15 @@ Hier können alle, die einen kreativen **neuen** Charakterentwurf (vor allem fü
 Desweiteren findet ihr auch ab sofort alle Entwurfsdateien unter folgendem Link. Dabei sind *alle*, die Entwürfe erstellen, dazu aufgefordert, diese auch sinnvoll dort zu speichern:
 https://github.com/TrueDoctor/ratatosk/tree/animation/animation/Designs
 
-### Anforderungen an das Grafikdesign:
+## Moodboard
+Zur Inspiration der Gestaltung der Diebe (und später auch anderer Charaktere) verwenden wir ab sofort ein *Moodboard*. 
+Ein Moodboard ist eine Sammlung von allerlei Bildern, die irgendetwas mit einem gemeinsamen Thema zu tun haben. 
+
+In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes sammeln um daraus noch bessere **eigene** Designs gestalten zu können. Der Link zum Moodboard: https://www.pinterest.de/design6242/dieb/
+
+**Bitte Beachtet:** Die Pinnwand ist privat. Damit ihr hinzugefügt werden könnt, müsst ihr euch einen Pinterest-Account [erstellen](https://www.pinterest.de/). Den Namen, den ihr dann gewählt habt, schickt ihr am besten Elias Schaut über Discord, damit er euch hinzufügen kann!
+
+## Anforderungen an das Grafikdesign:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
 - Keine Konturen oder sonstige feine Linien 
 - Großflächige Details verwenden
