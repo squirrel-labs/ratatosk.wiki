@@ -19,7 +19,7 @@ Ein Moodboard ist eine Sammlung von allerlei Bildern, die irgendetwas mit einem 
 In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes sammeln um daraus noch bessere **eigene** Designs gestalten zu können. Der Link zum Moodboard: https://www.pinterest.de/design6242/dieb/
 
 **Bitte Beachtet:** Die Pinnwand ist privat. Ihr euch einen Pinterest-Account [erstellen](https://www.pinterest.de/).\
-Folgt dann dem Link und ihr seit hinzugefügt: https://pin.it/vrc3yp7bbii6vr
+Folgt dann dem Link und ihr seit hinzugefügt: https://pin.it/xhxy6r2vlrxsju
 
 ## Anforderungen an das Grafikdesign:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
