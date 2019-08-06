@@ -10,8 +10,8 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 
 ## Charaktere
 ### Gemeinsames Interface
-In der 7. Brainstorming-Session wurde über das Balancing der einzelnen Charaktere gesprochen. Es wurde sich darauf geeinigt, dass alle Charaktere ein gemeinsames Interface besitzen, also jeder Charakter gewisse Dinge kann. Zusätzlich besitzt jeder Charakter ein eigenes Spezial, welches unabhängig von den Charakteren ist. Somit muss nur noch das Spezial gebalanced werden.
-Das Interface besteht aus:
+In der 7. Brainstorming-Session wurde über das Balancing der einzelnen Charaktere gesprochen. Es wurde sich darauf geeinigt, dass alle Charaktere ein gemeinsames Interface besitzen, also jeder Charakter gewisse Dinge kann. Zusätzlich besitzt jeder Charakter ein eigenes Spezial, welches unabhängig von den Charakteren ist. Somit muss nur noch das Spezial gebalanced werden. \
+Das *Interface* besteht aus:
 - Nahkampfwaffe mit 3 verschiedenen Höhen (hoch, eben, tief)
 - Ducken
 - Springen
@@ -31,8 +31,11 @@ Das Interface besteht aus:
 |Priester     |Kreuz        |||||    
 |Zombie       |linken Arm|||||
      
-### Settings:    
- * Castle    
- * Futuristisch    
- * gutes Steampunk    
- * Timehogg  
+## Level
+
+|Settings    |Umsetzung|
+|-|-|
+|Castle      ||
+|Futuristisch||
+|Steampunk   ||
+|Timehogg    ||
