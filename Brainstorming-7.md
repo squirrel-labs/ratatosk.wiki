@@ -9,10 +9,10 @@ Der Termin ist **ausgefallen**! \
 ## Tops
 0. Berichte
 1. Diskutieren über Charaktereigenschaften bzw. Fähigkeiten (nicht nur Dieb\*in, allgemein!) für richtiges Balancing
-2. Nutzen einer Art Design Dokument *\** debattieren, ggf erste Ideen sammeln  
+2. Nutzen einer Art Design Dokument\* debattieren, ggf. erste Ideen sammeln  
 2.1 In welchem Grad soll das Designdokument bindend sein?
 
-*\** Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
+\* Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
 
 ## Protokoll
 
@@ -33,7 +33,7 @@ Begin: 17:55 Uhr
 - Elias: Moodboard erstellt, Details im [Wiki](/TrueDoctor/ratatosk/wiki/Grafikdesign#moodboard)
 - Max: An Projektstuktur gearbeitet; Disskussion über 'cargo make'. Siehe [Wiki](/TrueDoctor/ratatosk/wiki/%5BDraft%5D-GIT-Branching-Development-Vorschlag) und [Cargo Workspaces](/TrueDoctor/ratatosk/pull/14)
 
--> **TODO Dennis:** Separate Jenkins-Projekte für built, test und format
+=> **TODO Dennis:** Separate Jenkins-Projekte für built, test und format
 
 ### Top 1: *Diskutieren über Charaktereigenschaften bzw. Fähigkeiten*
 - Ideen:
