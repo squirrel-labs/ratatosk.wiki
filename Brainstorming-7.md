@@ -9,10 +9,10 @@ Der Termin ist **ausgefallen**! \
 ## Tops
 0. Berichte
 1. Diskutieren über Charaktereigenschaften bzw. Fähigkeiten (nicht nur Dieb\*in, allgemein!) für richtiges Balancing
-2. Nutzen einer Art Design Dokument* debattieren, ggf. erste Ideen sammeln  
+2. Nutzen einer Art Design Dokument *\** debattieren, ggf erste Ideen sammeln  
 2.1 In welchem Grad soll das Designdokument bindend sein?
 
-\* Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
+*\** Moritz Erklärung: enthält grobe, nicht bindende Zielsetzung, Vorstellungen. [Beispiel](https://imgur.com/4a5gd)
 
 ## Protokoll
 
@@ -33,7 +33,7 @@ Begin: 17:55 Uhr
 - Elias: Moodboard erstellt, Details im [Wiki](/TrueDoctor/ratatosk/wiki/Grafikdesign#moodboard)
 - Max: An Projektstuktur gearbeitet; Disskussion über 'cargo make'. Siehe [Wiki](/TrueDoctor/ratatosk/wiki/%5BDraft%5D-GIT-Branching-Development-Vorschlag) und [Cargo Workspaces](/TrueDoctor/ratatosk/pull/14)
 
-=> **TODO Dennis:** Separate Jenkins-Projekte für built, test und format
+-> **TODO Dennis:** Separate Jenkins-Projekte für built, test und format
 
 ### Top 1: *Diskutieren über Charaktereigenschaften bzw. Fähigkeiten*
 - Ideen:
@@ -42,6 +42,12 @@ Begin: 17:55 Uhr
    3. Gruppen von Charakteren. Innerhalb der Gruppen wie 1., außerhalb unterschiedlich -> weniger Balancing
    4. Alle unterschiedlich
    5. Alle Charaktere gaben ein gemeinsames Interface, aber eigenen Spezial-Angriff und eigenes Movement
+- Diskussion:
+   1. Man will schon ein wenig Varianz
+   2. Wir wollen unterschiedlich starke Charaktere vermeiden, außerdem sind verschiedene Versionen mehr Aufwand. Evtl kann man als Kompromiss durch extra Optionen z.B. die Spezial-Fähigkeiten ausschalten
+   3. Verabschiede Skins sollen ohnehin möglich sein, ist also in Vorschlag 5 inbegriffen
+   4. Viel Aufwand und potenziell kein schönes Kampfgefühl, da man nicht richtig miteinander interagieren kann
+   5.  Es ist sichergestellt, dass alle Charaktere mit den anderen sinnvoll interagieren können, es gibt aber genug Spielraum für Varianz
 - Abstimmung: Abstimmung über 5 Vorschläge. Jeder hat eine Stimme. Jeder Idee kann maximal eine Stimme gegeben werden. Eine Idee benötigt die absolute Mehrheit, um gewählt zu werden. Die Ideen werden reihum vorgelesen, wer dafür ist, habt die Hand.
   - Einstimmige wurde Idee 5 gewählt
 - Diskutieren über Interface:
