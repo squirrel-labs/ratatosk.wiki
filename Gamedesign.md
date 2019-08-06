@@ -8,18 +8,27 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 
 ***
 
-### Charaktere
-  
-|Charakter|Fähigkeiten|
-|-|-|
-|Zauberer     |Zauberfaust|
-|Fechter      |Fechtschwert|
-|Dieb         |Rauchbombe werfen - Messer kämpfen Dolch werfen; Geldsack als Waffe|
-|Schildträger ||
-|Gladiator    | setting|
-|Assassin     ||
-|Priester     ||    
-|Zombie       | Waffe: er nimmt seinen linken Arm in die rechte Hand und vermöbelt damit seine Gegner |
+## Charaktere
+### Gemeinsames Interface
+In der 7. Brainstorming-Session wurde über das Balancing der einzelnen Charaktere gesprochen. Es wurde sich darauf geeinigt, dass alle Charaktere ein gemeinsames Interface besitzen, also jeder Charakter gewisse Dinge kann. Zusätzlich besitzt jeder Charakter ein eigenes Spezial, welches unabhängig von den Charakteren ist. Somit muss nur noch das Spezial gebalanced werden.
+Das Interface besteht aus:
+- Nahkampfwaffe mit 3 verschiedenen Höhen (hoch, eben, tief)
+- Ducken
+- Springen
+- Bewegen
+- Stehen
+
+### Charaktertabelle
+
+|Charakter    |Nahkampfwaffe|Ducken   |Springen  |Bewegen   |Stehen   |Spezial                                        |
+|-|-|-|-|-|-|-|
+|Zauberer     |Zauberfaust  |||||
+|Fechter      |Fechtschwert |||||
+|Dieb         |Dolch (kurz) oder Geldsack|normal|hoch|schneller|normal|Rauchbombe werfen; Dolch bzw. Sack werfen| |Schildträger |Schild       |||||
+|Gladiator    ||||||
+|Assassin     |zwei Dolche  |||||
+|Priester     |Kreuz        |||||    
+|Zombie       |er nimmt seinen linken Arm in die rechte Hand und vermöbelt damit seine Gegner |||||
      
 ### Settings:    
  * Castle    
