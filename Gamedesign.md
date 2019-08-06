@@ -24,11 +24,12 @@ Das Interface besteht aus:
 |-|-|-|-|-|-|-|
 |Zauberer     |Zauberfaust  |||||
 |Fechter      |Fechtschwert |||||
-|Dieb         |Dolch (kurz) oder Geldsack|normal|hoch|schneller|normal|Rauchbombe werfen; Dolch bzw. Sack werfen| |Schildträger |Schild       |||||
+|Dieb         |Dolch (kurz) oder Geldsack|normal|hoch|schnell; kann Rollen + Dash|normal|Rauchbombe werfen (Im Rauch sieht Dieb sich nur sich selbst, der andere Spieler gar nichts); Dolch bzw. Sack werfen| 
+|Schildträger |Schild       |||||
 |Gladiator    ||||||
 |Assassin     |zwei Dolche  |||||
 |Priester     |Kreuz        |||||    
-|Zombie       |er nimmt seinen linken Arm in die rechte Hand und vermöbelt damit seine Gegner |||||
+|Zombie       |linken Arm|||||
      
 ### Settings:    
  * Castle    
