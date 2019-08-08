@@ -105,7 +105,7 @@ __exports.start_graphics @ ratatosk-wasm.js:28
 Promise.then (async)
 onmessage @ worker.js:8
 ```
-Das ist insofern „besser“, als dass kein Compiler Fehler mehr erscheint…
+Das ist insofern „besser“, als dass kein Compiler-Fehler mehr erscheint…
 
 Jetzt gilt es, den Fehler einzugrenzen.
 Nach vielem herumprobieren merkt man, dass Aufrufe nach Javascript, wie z.B. `console.log` und nutzen von Strings
