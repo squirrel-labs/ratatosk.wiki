@@ -16,10 +16,11 @@ https://github.com/TrueDoctor/ratatosk/tree/animation/animation/Designs
 Zur Inspiration der Gestaltung der Diebe (und später auch anderer Charaktere) verwenden wir ab sofort ein *Moodboard*. 
 Ein Moodboard ist eine Sammlung von allerlei Bildern, die irgendetwas mit einem gemeinsamen Thema zu tun haben. 
 
-In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes sammeln um daraus noch bessere **eigene** Designs gestalten zu können. Der Link zum Moodboard: https://www.pinterest.de/design6242/dieb/
+In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes und des Eichhörnchen-Logos sammeln um daraus noch bessere **eigene** Designs gestalten zu können.
 
-**Bitte Beachtet:** Die Pinnwand ist privat. Ihr euch einen Pinterest-Account [erstellen](https://www.pinterest.de/).\
-Folgt dann dem Link und ihr seit hinzugefügt: https://pin.it/xhxy6r2vlrxsju
+**Bitte Beachtet:** Die Pinnwände sind privat. Ihr euch einen Pinterest-Account [erstellen](https://www.pinterest.de/).\
+Folgt dem Link und ihr könnt auf den Dieb zugreifen: https://pin.it/xhxy6r2vlrxsju \
+Folgt dem Link und ihr könnt auf das Eichhörnchen-Logo zugreifen: https://pin.it/eon3oaq376wm4d
 
 ## Anforderungen an das Grafikdesign:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
