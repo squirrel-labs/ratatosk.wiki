@@ -16,13 +16,14 @@ https://github.com/TrueDoctor/ratatosk/tree/animation/animation/Designs
 Zur Inspiration der Gestaltung der Diebe (und später auch anderer Charaktere) verwenden wir ab sofort ein *Moodboard*. 
 Ein Moodboard ist eine Sammlung von allerlei Bildern, die irgendetwas mit einem gemeinsamen Thema zu tun haben. 
 
-In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes und des Eichhörnchen-Logos sammeln um daraus noch bessere **eigene** Designs gestalten zu können. \
-Link zu der Dieb-Pinnwand: https://www.pinterest.de/design6242/dieb/ \
-Link zu der Eichhörnchen-Logo-Pinnwand: https://www.pinterest.de/design6242/eichh%C3%B6rnchen-logo/
+In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes und des Eichhörnchen-Logos sammeln um daraus noch bessere **eigene** Designs gestalten zu können.
 
-**Bitte Beachtet:** Die Pinnwände sind zwar öffentlich, wer es aber bearbeiten will, braucht ein [Pinterest-Account](https://www.pinterest.de/). \
-Folgt dem Link und ihr könnt die Dieb-Pinnwand bearbeiten: https://pin.it/xhxy6r2vlrxsju \
-Folgt dem Link und ihr könnt die Eichhörnchen-Logo-Pinnwand bearbeiten: https://pin.it/eon3oaq376wm4d
+**Bitte Beachtet:** Die Pinnwände sind zwar öffentlich, wer sie aber bearbeiten will, braucht ein [Pinterest-Account](https://www.pinterest.de/). Anschauen benötigt keinen Account.
+
+|                          |Link zum Anschauen                                         | Link zum Bearbeiten         |
+|-|-|-|
+|Dieb-Pinnwand             |[Klick mich](https://www.pinterest.de/design6242/dieb/)    |[Klick mich](https://pin.it/xhxy6r2vlrxsju)|
+|Eichhörnchen-Logo-Pinnwand|[Klick mich](https://www.pinterest.de/design6242/eichh%C3%B6rnchen-logo/)|[Klick mich](https://pin.it/eon3oaq376wm4d)|
 
 ## Anforderungen an das Grafikdesign:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
