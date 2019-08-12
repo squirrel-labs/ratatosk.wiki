@@ -20,10 +20,10 @@ In diesem Fall wollen wir alle möglichen Gestaltungen des Diebes und des Eichh�
 
 **Bitte Beachtet:** Die Pinnwände sind zwar öffentlich, wer sie aber bearbeiten will, braucht ein [Pinterest-Account](https://www.pinterest.de/). Anschauen benötigt keinen Account.
 
-|                          |Link zum Anschauen                                         | Link zum Bearbeiten         |
+|                              |Link zum Anschauen                                         | Link zum Bearbeiten         |
 |-|-|-|
-|Dieb-Pinnwand             |[Klick mich](https://www.pinterest.de/design6242/dieb/)    |[Klick mich](https://pin.it/xhxy6r2vlrxsju)|
-|Eichhörnchen-Logo-Pinnwand|[Klick mich](https://www.pinterest.de/design6242/eichh%C3%B6rnchen-logo/)|[Klick mich](https://pin.it/eon3oaq376wm4d)|
+|**Dieb-Pinnwand**             |[Klick mich!](https://www.pinterest.de/design6242/dieb/)   |[Klick mich!](https://pin.it/xhxy6r2vlrxsju)|
+|**Eichhörnchen-Logo-Pinnwand**|[Klick mich!](https://www.pinterest.de/design6242/eichh%C3%B6rnchen-logo/)|[Klick mich!](https://pin.it/eon3oaq376wm4d)|
 
 ## Anforderungen an das Grafikdesign:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
