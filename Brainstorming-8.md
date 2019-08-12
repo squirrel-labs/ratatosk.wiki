@@ -5,3 +5,7 @@ Als Treffpunkt ist die Info-Bib Raum 001.6 (bereits reserviert) ausgewählt.
 Über Zeit und Ort kann aber jederzeit in Discord diskutiert werden.
 
 ## Tops
+0. Berichte
+1. Moodboard zeigen (Elias)
+2. Zielsetzung diskutieren (Moritz)
+3. Über die dunkle Seite des Projekts diskutieren
