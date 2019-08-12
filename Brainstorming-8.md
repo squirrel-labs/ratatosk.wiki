@@ -27,7 +27,7 @@ Beginn: 17:34
 * Jan: Hat sich mit der Projektstruktur vertraut gemacht und angefangen Klassen umzubenennen.
 * Elias: Hat Moodboard ausgearbeitet und im Wiki dokumentiert + Skizzen Dieb
 * Max: merge cargo-workspaces into master \
--> **TODO: make System in die Dokumentation**
+-> ~**TODO: make System in die Dokumentation**~ *done*
 * Dennis: hat bei workspaces mitgearbeitet, rask_engine::math gefixt und Tests geschrieben.
 
 ### TOP 1: *Moodboard zeigen*
