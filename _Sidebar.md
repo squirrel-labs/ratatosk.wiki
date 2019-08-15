@@ -7,6 +7,7 @@
 >       [Nächste Session :arrow_forward:](/TrueDoctor/ratatosk/wiki/Brainstorming-9) \
 >       [Last Design-Session :point_left:](/TrueDoctor/ratatosk/wiki/Design-Session-3) \
 >       [Next Design-Session :point_right:](/TrueDoctor/ratatosk/wiki/Design-Session-4) \
+>       [Dunkle Seite :rainbow:](/TrueDoctor/ratatosk/wiki/Die-dunkle-Seite-des-Projekts) \
 > **Design**: \
 >       [Sound :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign) \
 >       [Grafikdesign :person_fencing:](/TrueDoctor/ratatosk/wiki/Grafikdesign) \
