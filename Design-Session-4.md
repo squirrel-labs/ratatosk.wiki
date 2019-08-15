@@ -21,7 +21,7 @@ Protokoll: - \
 Beginn: 17:48
 
 ### Top 1: *Moodboard besprechen*
-- Siehe /TrueDoctor/ratatosk/wiki/Brainstorming-8#top-1-moodboard-zeigen
+- Siehe https://github.com/TrueDoctor/ratatosk/wiki/Brainstorming-8#top-1-moodboard-zeigen
 
 ### Top 2: *Eingrenzen des Charakteraussehens des Diebes anhand des Gamedesigns und des Moodboards*
 - Stuck bei Dieb, sollten uns designtechnisch auch auf andere Dinge konzentrieren (vor allem GBO, Level, Charaktere)
