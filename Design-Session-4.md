@@ -24,5 +24,8 @@ Beginn: 17:48
 - Siehe https://github.com/TrueDoctor/ratatosk/wiki/Brainstorming-8#top-1-moodboard-zeigen
 
 ### Top 2: *Eingrenzen des Charakteraussehens des Diebes anhand des Gamedesigns und des Moodboards*
-- Stuck bei Dieb, sollten uns designtechnisch auch auf andere Dinge konzentrieren (vor allem GBO, Level, Charaktere)
-- Hit the Road Sam :fist_oncoming:
+- Stuck bei Dieb, sollten uns designtechnisch auch auf andere Dinge konzentrieren (vor allem GBO, Level, Charaktere) \
+  -> **TODO Elias, Anna:** Treffen und gemeinsam einen Dieb*\in entwerfen
+- Hit the Road Sam :fist_oncoming: (wegen Musik)
+
+Ende: 18:29 Uhr
