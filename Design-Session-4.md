@@ -8,3 +8,21 @@ Als Treffpunkt ist die Info-Bib Raum 001.6 (bereits reserviert) ausgewählt.
 ## Tops
 1. Moodboard besprechen
 2. Eingrenzen des Charakteraussehens des Diebes anhand des Gamedesigns und des Moodboards
+
+## Protokoll
+Anwesende:
+- Jan
+- Moritz
+- Anna
+- Elias
+
+Redeleitung: Elias \
+Protokoll: - \
+Beginn: 17:48
+
+### Top 1: *Moodboard besprechen*
+- Siehe /TrueDoctor/ratatosk/wiki/Brainstorming-8#top-1-moodboard-zeigen
+
+### Top 2: *Eingrenzen des Charakteraussehens des Diebes anhand des Gamedesigns und des Moodboards*
+- Stuck bei Dieb, sollten uns designtechnisch auch auf andere Dinge konzentrieren (vor allem GBO, Level, Charaktere)
+- Hit the Road Sam :fist_oncoming:
