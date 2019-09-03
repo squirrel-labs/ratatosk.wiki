@@ -32,7 +32,7 @@ Beginn: 17:34
 
 ### TOP 1: *Moodboard zeigen*
 * Elias hat ein Moodboard erstellt. Ein Moodboard ist eine Sammlung von Bildern Farben Motiven Landschaften etc. 
-* Jan: / Moritz: Haben Vorurteile gegenüber Pinterest. \
+* Jan / Moritz: Haben Vorurteile gegenüber Pinterest. \
 -> **TODO Elias: wird sich um das Vermeiden der Erstellung eines Accounts kümmern**
 * Dennis: Ein Moodboard dient der sukzessiven Entwicklung und Konkretisierung eines Entwurfes
 * Elias: auch Logos und Zeichnungen sind auf Pinterest.
@@ -41,7 +41,7 @@ Beginn: 17:34
 * Moritz: keine einheitliche Vorstellung des Ziels -> ändern
 * Elias: vom Charakter geht die Welt aus
 * Moritz: sowas wie Anzahl der Level soll festgelegt 
-* Jan: wir sollten erstmal programmieren, bevor wir über sowas wie die Anzahl der Level entscheiden \
+* Jan: wir sollten erstmal programmieren, bevor wir über sowas wie die Anzahl der Level entscheiden
 * Moritz:
   * mehrere Level
   * mehrere Charaktere
