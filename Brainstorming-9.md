@@ -65,7 +65,7 @@ Beginn: 17:45 Uhr
 ## Top 2: *Vorstellung Animation (Dennis)*
 - json Repräsentation ist sehr ähnlich zu spine Formaten (populäreres Format)
 - Können als spine exportieren
-- Es gibt parser-bibliotheken, die mit spine super umgehen können (macht alles viel leichter)
+- Es gibt Parser-Bibliotheken, die mit spine super umgehen können (macht alles viel leichter)
 - Offene Diskussion über 
 
 ## Top 3: *Globales Raster?*
