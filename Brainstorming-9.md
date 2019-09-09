@@ -59,7 +59,7 @@ Beginn: 17:45 Uhr
 - Game Engine (handle events, calculate tick, anfragen zurückschicken) (...)
 - (Miri-cargo-make) (Max)
 - Runterpixeln (Alle)
-- Coc erstellen (Dennis & Jan)
+- Coc erstellen (Alle)
 - Logo Umfragen (Moritz)
 
 ## Top 2: *Vorstellung Animation (Dennis)*
@@ -74,8 +74,8 @@ Beginn: 17:45 Uhr
 - (3) Alternative der Alternative: Alles wird halb-klein gerendert, dann hochskaliert und dann bekommt alles noch einen Pixeleffekt
 
 ## Top 4: *Diskussion*
-- Idee einer Einführung eines Coc (Code of conduced) (Konventionen bzw. Regeln, wie etwas geschehen sollte):
-  - z.B. Keine Diskriminierung für Arbeit für das Projekt
+- Idee einer Einführung eines Coc (Code of conduct) (Konventionen bzw. Regeln, wie etwas geschehen sollte):
+  - z.B. Keine Diskriminierung für Arbeit am das Projekt
 - Idee Einführung eines Kummerkastens
 
 Ende: 19:23 Uhr
