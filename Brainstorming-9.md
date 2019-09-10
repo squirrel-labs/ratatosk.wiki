@@ -28,7 +28,7 @@ Beginn: 17:45 Uhr
 
 ### Top 0: *Berichte*
 - Elias:
-  - Finalen Diebesentwurf vorgestellt:
+  - [Finalen Diebesentwurf](https://github.com/TrueDoctor/ratatosk/tree/animation/animation/Designs/Character/Thief/ThiefFinal) vorgestellt:
     - Grobentwurf gezeigt
     - Grobentwurf wurde runterskaliert und kontinuierlich händlisch entpixelt
     - Zerschnittene Gliedmaßen des Diebes vorgestellt
@@ -51,6 +51,7 @@ Beginn: 17:45 Uhr
     - Das ganze Spiel wird auf einer kleinen Auflösung gerendert, ist aber hochauflösend -> führt teilweise zu schlechter Pixelgraphik
     - Alternative: Globales Raster
 
+![](https://github.com/TrueDoctor/ratatosk/blob/animation/animation/WikiRessources/Kommunikationsdiagramm.jpg)
 ## Top 1: *Ziele*
 - Texturatlas erstellen (Jan)
 - Frontend (Jan)
@@ -66,12 +67,13 @@ Beginn: 17:45 Uhr
 - json Repräsentation ist sehr ähnlich zu spine Formaten (populäreres Format)
 - Können als spine exportieren
 - Es gibt Parser-Bibliotheken, die mit spine super umgehen können (macht alles viel leichter)
-- Offene Diskussion über 
 
 ## Top 3: *Globales Raster?*
 - (1) Das ganze Spiel wird auf einer sehr kleinen Auflösung gerendert, wird dann aber hochskaliert 
 - (2) Alternative: Sprites runterpixeln und auf den Bildschirm packen
 - (3) Alternative der Alternative: Alles wird halb-klein gerendert, dann hochskaliert und dann bekommt alles noch einen Pixeleffekt
+
+![](https://github.com/TrueDoctor/ratatosk/blob/animation/animation/WikiRessources/Skalieralternativen.jpg)
 
 ## Top 4: *Diskussion*
 - Idee einer Einführung eines Coc (Code of conduct) (Konventionen bzw. Regeln, wie etwas geschehen sollte):
