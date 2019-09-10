@@ -33,6 +33,9 @@ Koordiniert wird das ganze über einen gemeinsamen **[:video_game: Discord Serve
 |[Sounddesign :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign)   ||
 |[Leveldesign :european_castle:](/TrueDoctor/ratatosk/wiki/Leveldesign)    ||
 
+## Kommunikation der einzelnen Systeme
+![](https://github.com/TrueDoctor/ratatosk/blob/animation/animation/WikiRessources/Kommunikationsdiagramm.jpg)
+
 ## Anmutungskriterien
 In der 3. Brainstorming-Session haben wir uns auf Adjektive geeinigt, mit denen wir unser Projekt beschreiben möchten. Wir haben uns auf folgende Begriffe geeinigt:
 
