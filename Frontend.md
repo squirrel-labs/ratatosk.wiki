@@ -180,4 +180,5 @@ Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
 <hr />
 
 ## Erblicke ebenfalls
+* Das [[Spielprotokoll|Spielprotokoll]]
 * offizielles wasm-bindgen tutorial: https://rustwasm.github.io/docs/wasm-bindgen/
