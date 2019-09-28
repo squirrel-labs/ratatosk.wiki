@@ -1,6 +1,6 @@
 Das Backend teilt sich in mehrere Teile auf:
-* [Lobby](games.kobert.dev)
-* [Datenbank + WebAPI](games.kobert.dev/swagger)
+* [Lobby](https://games.kobert.dev)
+* [Datenbank + WebAPI](https://games.kobert.dev/swagger)
 * [Gameserver](#Rask-Server)
 * [[Game Engine|Gamelogik]]
 
