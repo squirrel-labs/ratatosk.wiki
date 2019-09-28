@@ -10,7 +10,7 @@ https://github.com/TrueDoctor/ratatosk/tree/wasm
 
 ### Support
 Aktuell wird leider *nicht* Firefox (selbst nicht die nightly versionen) unterstützt, weil dieser keine ausreichend ausgeprägte Unterstützung für die OffscreenCanvas-Technologie bietet.
-Getestet wird auf der neuesten Version von Chromium (state 22.06.2019: 74.0.3729) und Chrome Beta.
+Getestet wird auf der neuesten Version von Chromium (state 28.09.2019: 77.0.3865.90-1) und Chrome Beta.
 
 ### Installation
 Ihr wollt Ratatosk bei euch lokal bauen und hosten? Kein Problem! (\*hüstel\*) \
