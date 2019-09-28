@@ -12,3 +12,6 @@ Jeder Client bekommt über das Datenbank-Backend ein Token Ausgestellt, welches 
 # Game Engine
 
 Das `game_engine` crate beinhaltet grundlegende Datenstrukturen und Funktionen für die Speillogik. Dazu zählen unter anderem Vektoren und Matrizen. Der Code enthält Dokumentationskommentare, sollte also relativ selbsterklärend sein. Mit `cargo doc --open --no-deps` kann die Dokumentation generiert und im Browser geöffnet werden.
+
+## Erblicke ebenfalls
+* Das [[Spielprotokoll|Spielprotokoll]]
