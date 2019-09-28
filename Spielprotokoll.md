@@ -48,9 +48,11 @@ Diese Nachricht enthält eine Ressource, also zum Beispiel einen Texturatlas ode
 |--------|-----------------------------------------------------------------------------------------------------------|
 |        |                                                                                                           |
 
+---
+
 # Ressourcen
 ## Animation
-Eine Animations-Ressource sei folgendermaßen aufgebaut (integer seien auf **little endian** festgelegt):
+Eine Animations-Ressource sei folgendermaßen aufgebaut (Integer seien auf **little endian** festgelegt):
 
 | Bits   | Name               | Beschreibung                                                                         |
 |--------|--------------------|--------------------------------------------------------------------------------------|
