@@ -7,6 +7,11 @@ Das Treffen wird voraussichtlich immer Donnerstags um 16:00 Uhr in der ATIS stat
 # ToDos
 In diesem Bereich werden alle **ToDos** stehen, die momentan für *Animation* anstehen. Somit kann man gut den Überblick über die aktuellen Aufgaben beibehalten.
 
+## ToDo: Animationsformat für das Server-Client-Protokoll ausarbeiten und umsetzen (gerade im Gange)
+→ *Hauptartikel: [[Spielprotokoll|Spielprotokoll]]*
+
+Es muss ein Protokoll ausgearbeitet werden, mit dem der [[Rask-Server|Backend#rask-server]] mit den [[Browsern|Frontend]] kommunizieren kann. Darin ist unter anderem das Übertragen der Animationen notwendig. Änderungsvorschläge bezüglich des Protokolls sind natürlich jederzeit erwünscht.
+
 ## ToDo: Entwürfe für eine\*n Dieb\*in sammeln
 Momentan stehen wir noch sehr am Anfang! \
 Es gilt erst einmal herauszufinden, wie überhaupt unsere Charaktere aussehen sollen. Was sich hier prima eignet sind Entwürfe. Es ist deutlich leichter, durch 20 verschiedene Charakter gehen zu können, um zu erkennen, was gut aussieht. Darum sind **alle** dazu eingeladen, **Entwürfe zu erstellen**.
