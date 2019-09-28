@@ -1,5 +1,5 @@
 ## Einführung
-Vielleicht kennt ihr ja das Spiel [Nidhogg](/TrueDoctor/ratatosk/wiki/Nidhogg). \
+Vielleicht kennt ihr ja das Spiel [[Nidhogg|Nidhogg]]. \
 Dies ist ein kurzweiliges und sehr spaßiges Duellspiel.
 Es hat allerdings einige Dinge, die uns nicht gefallen:
 1. Das Projekt ist **nicht plattformunabhängig**
@@ -18,7 +18,7 @@ Der Quellcode und die Mitarbeit an diesem Projekt sind frei. Das Ziel dieses Pro
 Es steht allen frei, sich auf eigene Verantwortung einen eigenen Rask-Server aufzusetzen und bereits gehostete Angebote wahrzunehmen.
 
 ## Implementationsdetails
-Die Programmiersprache [Rust](https://doc.rust-lang.org/book/index.html) ist vor allem für seine low-cost abstractions und seine Sicherheit bekannt, daher wird Quellcode in Rust geschrieben, sowohl auf [Serverseite](https://github.com/TrueDoctor/ratatosk/wiki/Backend), als auch auf [Clientseite](https://github.com/TrueDoctor/ratatosk/wiki/Frontend). \
+Die Programmiersprache [[Rust|Backend]], als auch auf [[Clientseite|Frontend]]. \
 Um Rust auf dem Browser nutzen zu können und **maximale Performance** bereitstellen zu können nutzen wir die momentan leider noch nicht gut unterstützte [WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly)-Technologie.
 
 ## Projektkoordinierung
@@ -27,11 +27,11 @@ Koordiniert wird das ganze über einen gemeinsamen **[:video_game: Discord Serve
 ## Grobe Projektaufteilung
 |Design|Programmierung|
 |-|-|
-|[Gamedesign :memo:](/TrueDoctor/ratatosk/wiki/Gamedesign)     | [Frontend :space_invader:](/TrueDoctor/ratatosk/wiki/Frontend) |
-|[Grafikdesign :person_fencing:](/TrueDoctor/ratatosk/wiki/Grafikdesign) |[Backend :file_cabinet:](/TrueDoctor/ratatosk/wiki/Backend) |
-|[Animationen :film_strip:](/TrueDoctor/ratatosk/wiki/Animationen)   |[Gamelogik :gear:](/TrueDoctor/ratatosk/wiki/Gamelogik)| 
-|[Sounddesign :headphones:](/TrueDoctor/ratatosk/wiki/Sounddesign)   ||
-|[Leveldesign :european_castle:](/TrueDoctor/ratatosk/wiki/Leveldesign)    ||
+|[[Gamedesign :memo:|Gamedesign]]     | [[Frontend :space_invader:|Frontend]] |
+|[[Grafikdesign :person_fencing:|Grafikdesign]] |[[Backend :file_cabinet:|Backend]] |
+|[[Animationen :film_strip:|Animationen]]   |[[Gamelogik :gear:|Gamelogik]]| 
+|[[Sounddesign :headphones:|Sounddesign]]   ||
+|[[Leveldesign :european_castle:|Leveldesign]]    ||
 
 ## Kommunikation der einzelnen Systeme
 ![](https://github.com/TrueDoctor/ratatosk/blob/animation/animation/WikiRessources/Kommunikationsdiagramm.jpg)

@@ -30,8 +30,8 @@ Begin: 17:55 Uhr
 ### Top 0: *Berichte*
 - Dennis: Domain gekauft (rask.rocks), Mailserver eingerichtet (...@rask.rocks), Projekt läuft auf Server von Dennis (unter rask.rocks)
 - Jan: Überarbeitung von allerlei Dev-Zeug
-- Elias: Moodboard erstellt, Details im [Wiki](/TrueDoctor/ratatosk/wiki/Grafikdesign#moodboard)
-- Max: An Projektstuktur gearbeitet; Disskussion über 'cargo make'. Siehe [Wiki](/TrueDoctor/ratatosk/wiki/%5BDraft%5D-GIT-Branching-Development-Vorschlag) und [Cargo Workspaces](/TrueDoctor/ratatosk/pull/14)
+- Elias: Moodboard erstellt, Details im [[Wiki|Grafikdesign#moodboard]]
+- Max: An Projektstuktur gearbeitet; Disskussion über 'cargo make'. Siehe [[Wiki|%5BDraft%5D-GIT-Branching-Development-Vorschlag]] und [Cargo Workspaces](/TrueDoctor/ratatosk/pull/14)
 
 => **TODO Dennis:** Separate Jenkins-Projekte für built, test und format
 

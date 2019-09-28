@@ -2,7 +2,7 @@ Das Backend teilt sich in mehrere Teile auf:
 * [Lobby](games.kobert.dev)
 * [Datenbank + WebAPI](games.kobert.dev/swagger)
 * [Gameserver](#Rask-Server)
-* [Game Engine](https://github.com/TrueDoctor/ratatosk/wiki/Gamelogik)
+* [[Game Engine|Gamelogik]]
 
 # Rask-Server
 Der Server enthält in Kombinaton mit der Lobby eine abstrakte Spieleverwaltung. Das Rask Spiel ist als Modul integriert. Darin wir die Engine instanziert und das Spiel berechnet.
