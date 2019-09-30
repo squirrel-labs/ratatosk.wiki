@@ -12,6 +12,11 @@ Eine Nachricht ist wie Folgt aufgebaut:
 | *(16)* | `ext_opcode`     | Existiert nur, falls `opcode=255`                   |
 | …      | `payload`        | Die zu interpretirenden Daten                       |
 
+### Strings
+Strings seien im Protokoll folgendermaßen definiert:
+Ein String ist ein Array aus Bytes mit dynamischer Länge. Für jedes Byte b gilt:
+`char := b AND 127` und `continue := b AND 128`. Wobei `char` ein 7-bit ASCII-Character ist und `continue` kennzeichnet, ob das Byte b nicht das letzte Element des Arrays ist.
+
 ---
 
 # Server to Client
@@ -58,8 +63,9 @@ Eine Animations-Ressource sei folgendermaßen aufgebaut (Integer seien auf **lit
 |--------|--------------------|--------------------------------------------------------------------------------------|
 | 16     | `major_version`    | Der erste Teil der Versionsnummer (`major-version`.xx)                               |
 | 16     | `minor_version`    | Der zweite Teil der Versionsnummer (yy.`minor-version`)                              |
-| 16     | `tex_atlas_id`     | Die Id des für die Animation zu verwendenden Texturatlasses (auch "Skin genannt")    |
 | 16     | `subsprites_count` | Die Anzahl der Subsprites in dem Sprite                                              |
+| String | `anim_id`          | Der Identifier der Animation                                                         |
+| String | `subsprite_ids[]`  | Die Identifier für die Subsprites                                                    |
 | …      | `frames[]`         | Ein Array aller Animations-Frames                                                    |
 
 ### Animations-Frame
@@ -68,7 +74,7 @@ Ein Frame ist folgendermaßen aufgebaut:
 
 | Bits                   | Name             | Beschreibung                                                           |
 |------------------------|------------------|------------------------------------------------------------------------|
-| 32 float               | `rate`           | Ein *f32*. Die Dauer des Animations-Frames ist `duration⁻¹` Sekunden   |
+| 32 float               | `rate`           | Ein *f32*. Die Dauer des Animations-Frames ist `1/duration` Sekunden   |
 | 128*`subsprites_count` | `subsprites[]`   | Ein Array aller Subsprites                                             |
 
 ### Subsprites
