@@ -30,7 +30,7 @@ Beginn: 17:45 Uhr
 - Elias:
   - [Finalen Diebesentwurf](https://github.com/TrueDoctor/ratatosk/tree/animation/animation/Designs/Character/Thief/ThiefFinal) vorgestellt:
     - Grobentwurf gezeigt
-    - Grobentwurf wurde runterskaliert und kontinuierlich händlisch entpixelt
+    - Grobentwurf wurde runterskaliert und kontinuierlich händisch entpixelt
     - Zerschnittene Gliedmaßen des Diebes vorgestellt
     - Anfängliche Animationen gezeigt
   - Jan jagt Grobentwürfe durch seinen 'scaler'
@@ -40,13 +40,13 @@ Beginn: 17:45 Uhr
   - Stellt Kommunikationsdiagramm vor
   - Es existiert eine Lobby: https://games.kobert.dev/
   - Hat hauptsächlich an Backend und Gameserver gearbeitet
-  - Aktuelles Problem: Animationen Parsen -> **TODO: Dennis**
+  - Aktuelles Problem: Animationen parsen -> **TODO: Dennis**
 - Jan:
   - Hat 'Dinge' auf dem Frontend bearbeitet
   - Angefangen ein Spritesystem zu erstellen:
-    - Jeder Charakter ist ein Sprite aufgebaut aus Subsprites, die Gliedmaßen und ähnliches darstellen
+    - Jeder Charakter ist ein Sprite, aufgebaut aus Subsprites, die Gliedmaßen und ähnliches darstellen
   - **TODO Jan: Texturatlas erstellen, Interpolation von Frames**
-  - Grobe Animationstraslationen
+  - Grobe Animationstranslationen
   - Pixeleffekt:
     - Das ganze Spiel wird auf einer kleinen Auflösung gerendert, ist aber hochauflösend -> führt teilweise zu schlechter Pixelgraphik
     - Alternative: Globales Raster
@@ -60,7 +60,7 @@ Beginn: 17:45 Uhr
 - Game Engine (handle events, calculate tick, anfragen zurückschicken) (...)
 - (Miri-cargo-make) (Max)
 - Runterpixeln (Alle)
-- Coc erstellen (Alle)
+- Coc (Code of conduct) erstellen (Alle)
 - Logo Umfragen (Moritz)
 
 ## Top 2: *Vorstellung Animation (Dennis)*
@@ -76,8 +76,9 @@ Beginn: 17:45 Uhr
 ![](https://github.com/TrueDoctor/ratatosk/blob/animation/animation/WikiRessources/Skalieralternativen.jpg)
 
 ## Top 4: *Diskussion*
-- Idee einer Einführung eines Coc (Code of conduct) (Konventionen bzw. Regeln, wie etwas geschehen sollte):
-  - z.B. Keine Diskriminierung für Arbeit am das Projekt
-- Idee Einführung eines Kummerkastens
+- Ideen:
+  - Einführung eines Coc (Code of conduct) (Konventionen bzw. Regeln, wie etwas geschehen sollte):
+    - z.B. Keine Diskriminierung für Arbeit am Projekt
+  - Einführung eines Kummerkastens
 
 Ende: 19:23 Uhr
