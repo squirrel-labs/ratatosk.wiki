@@ -1,4 +1,4 @@
-Die Gameengine transzendiert [[Back|Backend]] und [[Frontend|Frontend]] und bildet die Spielwelt ab. Sie besteht aus Teilen, wie dem Spritesystem, Hitboxen, Gravitation, Animationen, Inputverarbeitung etc.
+Die Gameengine transzendiert [[Back-|Backend]] und [[Frontend|Frontend]] und bildet die Spielwelt ab. Sie besteht aus Teilen, wie dem Spritesystem, Hitboxen, Gravitation, Animationen, Inputverarbeitung etc.
 
 Die Gamelogik läuft sowohl auf dem Frontend im WebAssembly, als auch auf dem Backend. \
 Im Frontend läuft sie in einem eigenen WebWorker und kommuniziert mit dem Grafik-WebWorker und dem Backend. \
