@@ -1,4 +1,4 @@
-## Navigationsleiste
+## Navigation
 
 > ### **[[Main Page :octocat:|Home]]**
 > **Brainstorming**: \
