@@ -21,6 +21,9 @@ Das ist eine WebAssembly runtime hauptsächlich von Mozilla-Menschen. WASI war w
 #### Läuft Wasmtime im Web?
 Nö. Wäre ja auch zu schön gewesen.
 
+## WASI und Rust
+Scheint recht reibungslos zu laufen. Es gibt sogar ein eigenes target `wasm32-wasi` für WASI. Sogar rust-std nutzt mittlerweile WASI-syscalls (https://doc.rust-lang.org/std/time/struct.Instant.html#underlying-system-calls).
+
 ## Siehe zudem noch
 - [wasmtime's Hauptseite zu WASI](https://github.com/bytecodealliance/wasmtime/blob/master/docs/WASI-intro.md)
 - [wasmtime's Übersicht zu WASI (hilfreich)](https://github.com/bytecodealliance/wasmtime/blob/master/docs/WASI-overview.md)
