@@ -177,6 +177,8 @@ Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
 |2|1| P=2, Buffer 1 schreiben, P=1  |
 |2|2| Buffer 1 schreiben, P=1       |
 
+## [[WASI - WebAssembly System Interface|Wasi]]
+
 <hr />
 
 ## Erblicke ebenfalls
