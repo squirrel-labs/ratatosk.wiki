@@ -25,15 +25,16 @@ Dennis:
     * Clippy da drauf? Wie machen wir formatting? Auto-formatting?
 * Neue GitHub Organisation
 * Animationen werden nicht vorgerendert, sondern als Positions- und Rotationseigenschaften über das Netzwerk geschickt
-
 * cargo make sollte vlt überarbeitet werden
 
 Github organisation
 
 # TOP 1: frontend infrastructure
+![Lustiges Diagramm](https://cdn.discordapp.com/attachments/602864661884436481/684115567363227703/20200302_190038.jpg)
 * Diagram wurde erstellt
 
 # TOP 2: Zukunft
 * Jan pr bearbeiten
-* Es wurde über das ressourcen management gesprochen, siehe diagram
+* Es wurde über das Ressourcenmanagement gesprochen, siehe Diagramm
+https://cdn.discordapp.com/attachments/602864661884436481/684115459792175132/20200302_195700.jpg
 Ende 20:10
