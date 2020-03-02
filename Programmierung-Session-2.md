@@ -1,3 +1,7 @@
+Begin 18:00
+Anwesende: Max, Jan, Dennis
+Protokoll: Dennis
+
 # TOP 0: Berichte
 Max:
 * nix package management "hat nix gemacht"
@@ -31,4 +35,5 @@ Github organisation
 
 # TOP 2: Zukunft
 * Jan pr bearbeiten
-Es wurde über das ressourcen management gesprochen, siehe diagram
+* Es wurde über das ressourcen management gesprochen, siehe diagram
+Ende 20:10
