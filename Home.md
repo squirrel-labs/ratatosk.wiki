@@ -30,6 +30,7 @@ Momentan findet lediglich eine Unterteilung zwischen Design und Programmierung s
 
 ### Programmierung Brainstorming
 1. [[Erste Programmierung-Session|Programmierung-Session-1]] (angesetzt am 15.07.2019)
+2. [[Zweite Programmierung-Session|Programmierung-Session-2]] (angesetzt am 02.03.2020)
 
 ## Mitmachen
 Ihr wollt am Projekt teilhaben, dann ist das kein Problem!
