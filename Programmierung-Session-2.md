@@ -36,5 +36,6 @@ Github organisation
 # TOP 2: Zukunft
 * Jan pr bearbeiten
 * Es wurde über das Ressourcenmanagement gesprochen, siehe Diagramm
-https://cdn.discordapp.com/attachments/602864661884436481/684115459792175132/20200302_195700.jpg
+![Lustiges Diagramm 2](https://cdn.discordapp.com/attachments/602864661884436481/684115459792175132/20200302_195700.jpg)
+
 Ende 20:10
