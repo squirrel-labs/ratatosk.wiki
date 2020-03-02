@@ -22,17 +22,12 @@ Dennis:
 * Neue GitHub Organisation
 * Animationen werden nicht vorgerendert, sondern als Positions- und Rotationseigenschaften über das Netzwerk geschickt
 
-
 * cargo make sollte vlt überarbeitet werden
 
 Github organisation
 
-
-
 # TOP 1: frontend infrastructure
 * Diagram wurde erstellt
-*
-
 
 # TOP 2: Zukunft
 * Jan pr bearbeiten
