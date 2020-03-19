@@ -185,7 +185,7 @@ Der Main-Thread und der Logic-Thread sollen kommunizieren. Der Main-Thread bekom
 Falls Daten vom Logic-Thread zum Main-Thread geschickt werden müssen, ist das nicht allzuschwer durch einen einfachen Aufruf auf `postMessage` zu realisieren, das ist halbwegs performant (siehe hierzu [MDN Using Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers#Sending_messages_to_and_from_a_shared_worker)). Effiziente Kommunikation von Main zu Logic ist allerdings nicht mehr über javascript `postMessage` möglich, weil dafür Logic nicht blockieren darf und zudem eine asynchrone `onmessage`-Funktion in javascript einen context switch durchführen müsste. Die Folgerung ist also, wir benötigen eine Queue-Implementation auf dem shared memory.
 
 #### Erster Ansatz
-Der Main-Thread behandelt Resourcen, die über WebSocket kommen…Zwischencommit
+**Wichtiger Diskussionspunkt, muss noch besprochen werden**
 
 ---
 
