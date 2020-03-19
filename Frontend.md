@@ -149,7 +149,7 @@ Jetzt hat die Grafik zum einen Teil den alten Status, zum anderen Teil aber den 
 
 ##### Was machen wir dann?
 
-## Aktuelle Buffer-Idee (WIP) (hat sich aber bisher ganz gut bewährt)
+## Aktuelle Buffer-Idee (hat sich bisher ganz gut bewährt)
 
 Es gibt zwei Buffer (1 und 2), die jeweils einen Game-State speichern können. Weiterhin gibt es eine Consumer-Flag (C) und eine Producer-Flag (P), welche jeweils die Zustände 0 (kein Buffer), 1 (Buffer 1) oder 2 (Buffer 2) haben können und beide mit 0 initialisiert werden. P zeigt an, in welchem Buffer valide Daten liegen, C zeigt an, aus welchem Buffer gerade gelesen wird. Das System beruht darauf dass immer ein Thread nur liest und der andere nur schreibt.
 
@@ -177,7 +177,17 @@ Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
 |2|1| P=2, Buffer 1 schreiben, P=1  |
 |2|2| Buffer 1 schreiben, P=1       |
 
-<hr />
+---
+
+### Message queue
+> #### *review required*, WIP
+Der Main-Thread und der Logic-Thread sollen kommunizieren. Der Main-Thread bekommt user input und WebSocket-Nachrichten. Diese sollen irendwie auf den Logic-Thread kommen und zwar möglichst ohne viel Latenz.
+Falls Daten vom Logic-Thread zum Main-Thread geschickt werden müssen, ist das nicht allzuschwer durch einen einfachen Aufruf auf `postMessage` zu realisieren, das ist halbwegs performant (siehe hierzu [MDN Using Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers#Sending_messages_to_and_from_a_shared_worker)). Effiziente Kommunikation von Main zu Logic ist allerdings nicht mehr über javascript `postMessage` möglich, weil dafür Logic nicht blockieren darf und zudem eine asynchrone `onmessage`-Funktion in javascript einen context switch durchführen müsste. Die Folgerung ist also, wir benötigen eine Queue-Implementation auf dem shared memory.
+
+#### Erster Ansatz
+Der Main-Thread behandelt Resourcen, die über WebSocket kommen…Zwischencommit
+
+---
 
 ## Erblicke ebenfalls
 * Das [[Spielprotokoll|Spielprotokoll]]
