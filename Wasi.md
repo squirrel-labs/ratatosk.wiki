@@ -1,5 +1,11 @@
 # WASI - WebAssembly System Interface
 
+
+```diff
+- WASI will not be used in this project. WASI is and probably will be slow on browsers.
+- This page may be deleted in future.
+```
+
 WASI ist eine verallgemeinerte Schnittstelle zu einem virtuellen Betriebssystem. Das heißt, man kann durch diese Schnittstelle in WebAssembly unixoide Funktionen nutzten, wie z.B. [`fd_read()`](https://github.com/bytecodealliance/wasmtime/blob/master/docs/WASI-api.md#__wasi_fd_read) oder [`clock_time_get()`](https://github.com/bytecodealliance/wasmtime/blob/master/docs/WASI-api.md#__wasi_clock_time_get). Leider sind Informationen zu dem Thema noch Mangelware und es scheint nicht garantiert zu sein, dass es sich durchsetzt. [[Informative Weblinks unten|Wasi#Siehe zudem noch]].
 
 ### Läuft WASI einfach so im Browser?
