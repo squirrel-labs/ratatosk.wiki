@@ -10,7 +10,7 @@ Eine Nachricht ist wie Folgt aufgebaut:
 |--------|------------------|-----------------------------------------------------|
 | 8      | `opcode`         | die Art der geschickten Nachricht                   |
 | *(16)* | `ext_opcode`     | Existiert nur, falls `opcode=255`                   |
-| …      | `payload`        | Die zu interpretirenden Daten                       |
+|align 32| `payload`        | Die zu interpretirenden Daten                       |
 
 ### Strings
 Strings seien im Protokoll folgendermaßen definiert:
