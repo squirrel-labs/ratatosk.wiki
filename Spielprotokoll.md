@@ -47,13 +47,21 @@ Diese Nachricht enthält eine Ressource, also zum Beispiel einen Texturatlas ode
 
 # Client to Server
 
-## Opcodes
+| Nummer | Name                                              |
+|--------|---------------------------------------------------|
+| 128    | `push-game-state`                                 |
 
-| Nummer | Name                                                                                                      |
-|--------|-----------------------------------------------------------------------------------------------------------|
-|        |                                                                                                           |
+### push-game-state
+##### Beschreibung
+Diese Nachricht enthält ein GameState, in diesem speicher der Client seine wichtigsten Spielinformationen.
+##### Payloadinterpretation
+| Bits   | Name             | Beschreibung                                        |
+|--------|------------------|-----------------------------------------------------|
+| 32     | `player_x`       | x Position des Spielers                             |
+| 32     | `player_y`       | y Position des Spielers                             |
+| 32     | `player_status`  | bit maske mit releventen informationen              |
 
----
+
 
 # Ressourcen
 ## Animation
