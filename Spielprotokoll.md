@@ -35,6 +35,7 @@ Diese Nachricht enthält eine Ressource, also zum Beispiel einen Texturatlas ode
 | Bits   | Name             | Beschreibung                                        |
 |--------|------------------|-----------------------------------------------------|
 | 16     | `res_type`       | die Art der geschickten Ressource                   |
+| 16     | `res_id`         | die globale ID der geschickten Ressource            |
 | …      | `res_data`       | Die Ressourcen-Daten                                |
 
 ##### Resourcen-Art
