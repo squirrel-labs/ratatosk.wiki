@@ -17,5 +17,5 @@
 >       [[Gamelogik :gear:|Gamelogik]] \
 >       [[Frontend :space_invader:|Frontend]] \
 >       [[Backend :file_cabinet:|Backend]] \
->       [[Spielprotokol :roll_of_paper:|Spielprotokol]]
+>       [[Spielprotokoll :roll_of_paper:|Spielprotokoll]]
  
