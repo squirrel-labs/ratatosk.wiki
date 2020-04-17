@@ -41,8 +41,8 @@ Diese Nachricht enthält eine Ressource, also zum Beispiel einen Texturatlas ode
 ##### Resourcen-Art
 | `res_type` | Name                |
 |------------|---------------------|
-| 2          | Texturenatlas       |
-| 3          | Animation           |
+| 2          | PNG Texture         |
+| 3          | Charakter           |
 | 4          | Sounddaten          |
 
 
@@ -77,49 +77,39 @@ Diese Nachricht enthält ein GameState, in diesem speicher der Client seine wich
 
 
 # Ressourcen
+## PNG
+Textur abgespeichert im PNG Format
+
+| Bits   | Name               | Beschreibung                                                                         |
+|--------|--------------------|--------------------------------------------------------------------------------------|
+|  -     | `data`             | Bytearray mit png Daten                                                  |
+
+## Charakter
+Ein Charakter sei eine Ansammlung von Textur, Atlas und Animationsdatei
+
+| Bits   | Name               | Beschreibung                                        |
+|--------|--------------------|-----------------------------------------------------|
+|  32    | `Texture`          | Länge der Textur Sektion                            |
+|  32    | `Atlas`            | Länge der Atlas Sektion                             |
+|  32    | `Animation`        | Länge der Animations Sektion                        |
+|  -     | `texture_data`     | Bytearray mit .png Daten                            |           
+|  -     | `atlas_data`       | Bytearray mit .atlas Daten                          |
+|  -     | `animation_data`   | Bytearray mit .json Daten                           |
+
+
+## Sound
+Sound abgespeichert im mp3 Format
+
+| Bits   | Name               | Beschreibung                                                                         |
+|--------|--------------------|--------------------------------------------------------------------------------------|
+|  -     | 'data'             | Bytearray mit mp3 Daten                                                  |
+
+
 ## Animation
 Eine Animations-Ressource sei folgendermaßen aufgebaut (Integer seien auf **little endian** festgelegt):
 
 | Bits   | Name               | Beschreibung                                                                         |
 |--------|--------------------|--------------------------------------------------------------------------------------|
-| 16     | `major_version`    | Der erste Teil der Versionsnummer (`major-version`.xx)                               |
-| 16     | `minor_version`    | Der zweite Teil der Versionsnummer (yy.`minor-version`)                              |
-| 16     | `subsprites_count` | Die Anzahl der Subsprites in dem Sprite                                              |
-| String | `anim_id`          | Der Identifier der Animation                                                         |
-| String | `subsprite_ids[]`  | Die Identifier für die Subsprites                                                    |
-| …      | `frames[]`         | Ein Array aller Animations-Frames                                                    |
+| 16     | `major_version`    | Der erste Teil der Versionsnummer (`major-version`.xx)                                                  |
 
-### Animations-Frame
-Ein Animations-Frame (Element von `frames[]`) beschreibt den Zustand aller Subsprites innerhalb des Animations-Frames.
-Ein Frame ist folgendermaßen aufgebaut:
 
-| Bits                   | Name             | Beschreibung                                                           |
-|------------------------|------------------|------------------------------------------------------------------------|
-| 32 float               | `rate`           | Ein *f32*. Die Dauer des Animations-Frames ist `1/duration` Sekunden   |
-| 128*`subsprites_count` | `subsprites[]`   | Ein Array aller Subsprites                                             |
-
-### Subsprites
-Ein Subsprite (Element von `subsprites[]`) ist ein Viereck, über das man eine Textur legt.
-Es wird dargestellt über die Transformation eines Einheitsquadrates (also die Punkte (±1, ±1)).
-Eine Transformation wird als 3x3 Transformationsmatrix dargestellt, jedoch abgespeckt abgespeichert.
-Es sei `A` die Transformationsmatrix mit \
-```math
-    ( a   b   x )
-A = ( c   d   y )
-    ( 0   0   1 )
-```
-Die Matrix wird ermittelt durch die Werte `a`, `b`, `c`, `d`, `x` und `y`. \
-Dabei sind `a`, `b`, `c` und `d` jeweils 16-bit fixed-point Zahlen im Intervall [-1, 1] \
-und `x` und `y` sind 32-bit floating-point Zahlen. \
-Eine Subsprite wird in folgender Form abgespeichert:
-
-| Bits | Name |
-|------|------|
-| 16   | `a`  |
-| 16   | `b`  |
-| 16   | `c`  |
-| 16   | `d`  |
-| 32   | `x`  |
-| 32   | `y`  |
-
-Ein Subsprite braucht daher 128 Bits Speicher.
