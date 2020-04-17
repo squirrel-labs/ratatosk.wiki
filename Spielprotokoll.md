@@ -26,6 +26,7 @@ Ein String ist ein Array aus Bytes mit dynamischer Länge. Für jedes Byte b gil
 | Nummer | Name                                              |
 |--------|---------------------------------------------------|
 | 10     | `push-resource`                                   |
+| 11     | `push-game-state`                                 |
 
 ### push-resource
 ##### Beschreibung
@@ -43,6 +44,17 @@ Diese Nachricht enthält eine Ressource, also zum Beispiel einen Texturatlas ode
 | 3          | Animation           |
 | 4          | Sounddaten          |
 
+
+### push-game-state
+##### Beschreibung
+Diese Nachricht enthält ein GameState, in diesem speicher der Server die wichtigsten Spielinformationen.
+##### Payloadinterpretation
+| Bits   | Name             | Beschreibung                                        |
+|--------|------------------|-----------------------------------------------------|
+| 32     | `other_player_x`       | x Position des Spielers                       |
+| 32     | `other_player_y`       | y Position des Spielers                       |
+| 32     | `other_player_status`  | bit maske mit relevanten informationen        |
+
 ---
 
 # Client to Server
@@ -59,7 +71,7 @@ Diese Nachricht enthält ein GameState, in diesem speicher der Client seine wich
 |--------|------------------|-----------------------------------------------------|
 | 32     | `player_x`       | x Position des Spielers                             |
 | 32     | `player_y`       | y Position des Spielers                             |
-| 32     | `player_status`  | bit maske mit releventen informationen              |
+| 32     | `player_status`  | bit maske mit relevanten informationen              |
 
 
 
