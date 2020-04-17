@@ -16,5 +16,6 @@
 > **Programmierung**: \
 >       [[Gamelogik :gear:|Gamelogik]] \
 >       [[Frontend :space_invader:|Frontend]] \
->       [[Backend :file_cabinet:|Backend]]
+>       [[Backend :file_cabinet:|Backend]] \
+>       [[Spielprotokol :roll_of_paper:|Spielprotokol]]
  
