@@ -184,8 +184,32 @@ Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
 Der Main-Thread und der Logic-Thread sollen kommunizieren. Der Main-Thread bekommt user input und WebSocket-Nachrichten. Diese sollen irendwie auf den Logic-Thread kommen und zwar möglichst ohne viel Latenz.
 Falls Daten vom Logic-Thread zum Main-Thread geschickt werden müssen, ist das nicht allzuschwer durch einen einfachen Aufruf auf `postMessage` zu realisieren, das ist halbwegs performant (siehe hierzu [MDN Using Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers#Sending_messages_to_and_from_a_shared_worker)). Effiziente Kommunikation von Main zu Logic ist allerdings nicht mehr über javascript `postMessage` möglich, weil dafür Logic nicht blockieren darf und zudem eine asynchrone `onmessage`-Funktion in javascript einen context switch durchführen müsste. Die Folgerung ist also, wir benötigen eine Queue-Implementation auf dem shared memory.
 
-#### Erster Ansatz
-**Wichtiger Diskussionspunkt, muss noch besprochen werden**
+## Main thread
+
+### Event handling
+
+Event handling consists of handling the WebSocket connections and receiving user inputs. This is achieved by moving the WebSocket implementation to the main thread. To communicate with the logic thread, the main thread parses the game messages and resources and writes them into the shared array buffer.  
+
+### Timer loop
+
+The main thread uses the `setInterval`-function to regularly write the current time into the shared array buffer and wake the logic thread up. 
+
+## Logic thread
+
+The logic thread parses all messages in the message queue (realized through a linked list in the shared array buffer). Afterwards, it calculates the next game tick, writes the updated sprite positions to the double buffer, and queues updates to be sent to the server via the WebSocket connection.
+Finally, the thread goes to sleep and blocks until it is woken up by the timer function.   
+
+## Graphics thread
+
+The graphics thread does not need accurate timing information since it just renders sprites with predetermined locations on the screen. The thread basically reads the current game state for the double buffer and renders it. When it has finished, it checks whether there is new data available in the buffer.
+
+Once the graphics thread has checked the double buffer, there are two cases:
+- #### Case 1: New data available
+    - draw everything
+    - check the double buffer again
+- #### Case 2: No new data available
+    - use `i32.atomic.wait` to block until new data is written to the buffer
+    - continue with case 1
 
 ---
 
